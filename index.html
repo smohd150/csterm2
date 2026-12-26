@@ -705,41 +705,312 @@ body{background:radial-gradient(circle at 90% 0,#e8f0fb 0,transparent 29%),var(-
 <section class="deep-section"><h3>Your Module 11 exam result</h3><div class="deep-answer">23 / 30 · 76.7%</div><p>Seven questions to revisit: installation phase order; Default allocation unit size; quick format; Access CPU ROM; Identify boot device; default OS in single boot; and BIOS loading the bootloader for dual boot.</p></section>
 </div>
 </div>
+
 <div class="guide-panel" id="g5">
-    <div class="guide-grid">
-      <article class="guide-card"><h3>Module 12 overview · Operating System Configuration</h3><p>This module covers seven lessons: user accounts; application software; application troubleshooting; device drivers; installing and updating drivers; Plug and Play; and firewalls.</p><ul><li>Manage user accounts and permission levels.</li><li>Install and update applications safely.</li><li>Identify causes of application errors and work through troubleshooting steps.</li><li>Understand, install and update device drivers.</li><li>Explain Plug and Play and the purpose of a firewall.</li></ul></article>
-      <article class="guide-card"><h3>Lesson 1 · User accounts and credentials</h3><ul><li>A <b>user</b> is a person using the computer. <b>Credentials</b> are the user ID and password supplied at sign-in; a user ID should be unique on that system.</li><li>A <b>user account</b> is the credentials used to log in. The operating system authenticates the credentials against its account database.</li><li><b>Administrator:</b> highest permission level; can create/manage accounts, install/manage applications, and change global settings.</li><li><b>Standard user:</b> can use installed applications, use their own login details, and personalize desktop settings.</li><li>The OS creates a user profile containing personal settings such as desktop background, notification settings, color scheme, saved passwords and browser history.</li></ul></article>
-      <article class="guide-card"><h3>Lesson 1 · Create and configure a local account</h3><p><b>Create:</b> Start → Settings → Accounts → Add someone else to this PC → I don't have this person's sign-in information → Add a user without a Microsoft account → enter a username and password → answer the security questions.</p><p><b>Change account type:</b> Start → Settings → Accounts → Family & other users → select the account → Change account type → choose the type → OK.</p><div class="callout">Keep at least one administrator account on the computer.</div></article>
-      <article class="guide-card"><h3>Lesson 1 · Edit an account</h3><p>Use Computer Management → System Tools → Local Users and Groups → Users. Right-click the account, choose Properties, make changes, then Apply and OK.</p><p>Another route is <code>Windows + R</code>, then <code>netplwiz</code>. A profile picture can be changed from the Your info page while signed in to that account.</p></article>
-      <article class="guide-card"><h3>Lesson 2 · Application software and installation packages</h3><p>An <b>application</b> is a software program developed to perform a specific function or set of functions.</p><p>Software packages may come from a developer repository, the developer's website, or removable media such as a CD, DVD, Blu-ray disc or USB flash drive. Use trusted sources.</p><p>An installer package is commonly a compressed file or self-installing executable. It may contain executable files, device drivers, help/library files and registry files. A developer may include an executable or batch file to automate installation.</p></article>
-      <article class="guide-card"><h3>Lesson 2 · Why and how to update software</h3><ul><li>Updates can improve security, fix bugs and enhance features; they can also correct inaccuracies.</li><li>Some applications, such as cloud applications or antivirus software, update automatically. For manual updates, check the vendor or manufacturer's website.</li></ul><p><b>Windows:</b> Start → Settings → Update and Security → Check for updates → wait → Install.</p><p><b>macOS:</b> Apple menu → About This Mac → Software Update → wait → Show Details → Install. Some updates require a restart.</p></article>
-      <article class="guide-card"><h3>Lesson 3 · Common causes of application errors</h3><ul><li>A required item is missing.</li><li>An operating-system component is not interacting correctly with the application.</li><li>A required hardware component is absent.</li></ul><p>Use the application's help documents and developer website for recommended corrective steps.</p></article>
-      <article class="guide-card"><h3>Lesson 3 · Nine troubleshooting steps</h3><ol><li>Note the error; check application help documents and the developer website.</li><li>Free system memory by closing applications. Use Task Manager, Activity Monitor or Linux <code>top</code>; end the task if required.</li><li>Restart the application or system.</li><li>Check for application and OS updates.</li><li>Scan for malware using a security tool such as Windows Security.</li><li>After scanning, uninstall and reinstall the application from a trusted source if needed.</li><li>Check recent hardware/software changes. Back up data before reverting a change; the slides mention restore or snapshot tools.</li><li>Check whether a firewall is blocking content or permissions. Do not routinely disable the firewall; ask the network administrator when needed.</li><li>Restart in Safe Mode.</li></ol></article>
-      <article class="guide-card"><h3>Lesson 4 · What a device driver does</h3><p>A <b>device driver</b> is special software that controls a specific hardware device connected to the computer. It acts as a translator between the hardware, operating system and applications.</p><ul><li>It translates instructions or user input into language the hardware understands.</li><li>Drivers are hardware-specific. Devices that perform similar functions can still need different drivers because manufacturers may use different commands.</li><li>Examples include drivers for printers, scanners and graphics cards.</li><li>Manufacturers may provide installation guides and drivers on optical/USB media, embedded in a device, or on their support website.</li></ul><div class="callout">Manufacturer support pages are a recommended place to find updated drivers and compatibility information.</div></article>
-      <article class="guide-card"><h3>Lesson 5 · Open Device Manager and update a driver</h3><div class="formula">Windows + R → devmgmt.msc → OK</div><ol><li>Open Device Manager.</li><li>Right-click the device.</li><li>Choose <b>Update driver</b>.</li><li>Choose <b>Search automatically for updated driver software</b>.</li><li>If Windows cannot find one, check the manufacturer's website.</li></ol><p>Drivers help devices and their full feature sets work correctly. Updating can protect the computer, fix problems and help devices function properly.</p></article>
-      <article class="guide-card"><h3>Lesson 5 · Reinstall a device driver</h3><ol><li>Open Device Manager.</li><li>Right-click the device and choose <b>Uninstall device</b>.</li><li>Restart the computer.</li><li>Windows attempts to reinstall the driver.</li></ol><p>The course recommends using the most recent manufacturer-provided drivers and applications.</p></article>
-      <article class="guide-card"><h3>Lesson 6 · Plug and Play (PnP)</h3><p><b>Plug and Play</b> is hardware and software support that lets a computer detect/discover, install and prepare a connected device with little or no user or administrator intervention.</p><ul><li>Examples of peripherals: keyboard and mouse (input); monitor and printer (output).</li><li><b>Hot plug / hot swap</b> allows supported devices to be connected or removed without shutting down or restarting. Examples in the slides include USB, IEEE 1394 FireWire and Thunderbolt.</li><li>The lesson explains that BIOS is stored in ROM, initializes basic hardware and starts the OS; drivers are loaded into system memory during startup.</li></ul></article>
-      <article class="guide-card"><h3>Lesson 7 · Firewall purpose and types</h3><p>A <b>firewall</b> is a gatekeeper that decides which data is allowed to pass into or out of a network. It can help protect against unwanted or malicious data and unauthorized remote access.</p><ul><li><b>Hardware-based:</b> a physical device between the internal network and an external gateway.</li><li><b>Software-based:</b> software installed on a desktop computer or phone.</li><li>Firewall rules/policies determine which traffic is permitted or blocked.</li></ul></article>
-      <article class="guide-card"><h3>Lesson 7 · Firewall rule examples</h3><ul><li><b>Incoming data:</b> check its source/destination. Example: allow only messages from <code>abc.inc</code> to reach Finance.</li><li><b>Outgoing data:</b> restrict what users may send or access. Example: allow only top management to access personal email through the organization network.</li><li><b>Content filtering:</b> block messages with video or audio attachments.</li><li><b>Port/protocol filtering:</b> block FTP requests entering or leaving the network.</li></ul><div class="callout">Exam reminder: do not treat disabling the firewall as an ordinary troubleshooting step. The lesson warns that it can create a security breach.</div></article>
-      <article class="guide-card"><h3>Your Module 12 final exam result</h3><div class="formula">28 / 30 correct · 93.3%</div><p>You completed the 30-question Module 12 final exam. You answered 28 questions correctly.</p><ul><li><b>Q3:</b> The correct answer was <b>B. Task Manager</b>, not Device Manager. Task Manager can close an unresponsive application and help free system memory.</li><li><b>Q17:</b> The correct answer was <b>B. Back up your data</b> before reverting a recent hardware or software change.</li></ul><p>Your other 28 answers were correct, including the final multi-select question (A, B and C).</p><div class="callout">The complete 30-question exam is available in the Module 12 final-exam button in the practice section. Your recorded answers and the correct answers are shown in the review below.</div></article>
-      <article class="guide-card" style="grid-column:1/-1"><h3>Module 12 · Full final exam answer review</h3><p>All 30 exam questions are retained in order. Your selections are compared with the correct answer key.</p><div id="m12Review"></div></article>
-    </div>
-  </div>
+<div class="deep-reading">
+<section class="deep-section">
+<h3>Module 12 · Operating System Configuration — complete reading guide</h3>
+<p class="deep-lead">This module teaches how to configure an operating system after installation. It covers user accounts, application software, troubleshooting, device drivers, driver installation and updates, Plug and Play, and firewalls. Read each section as a lesson, then use the memorisation cards and checks to prepare for the exam.</p>
+<div class="deep-callout"><b>Seven lessons:</b> (1) Add, configure and edit user accounts. (2) Install and update application software. (3) Troubleshoot application software. (4) Explain device drivers. (5) Install and update device drivers. (6) Define Plug and Play. (7) Identify the use case of a firewall.</div>
+<div class="deep-mini-grid"><div class="deep-mini"><b>ACCOUNTS</b><span>Who can sign in, and what permissions they have.</span></div><div class="deep-mini"><b>SOFTWARE & DRIVERS</b><span>Install, update and troubleshoot programs and hardware support.</span></div><div class="deep-mini"><b>NETWORK SAFETY</b><span>Plug and Play, firewall rules and allowed traffic.</span></div></div>
+</section>
 
+<section class="deep-section">
+<h3>1. User accounts, permissions and credentials</h3>
+<p>A <b>user</b> is a person using the computer. <b>Credentials</b> are the sign-in details, such as a user ID and password. The operating system checks the credentials against its user-account database to authenticate the person.</p>
+<div class="deep-steps">
+<div class="deep-step"><b>Enter credentials:</b> the user supplies a user ID and password.</div>
+<div class="deep-step"><b>Authenticate:</b> the OS checks the supplied information against its account database.</div>
+<div class="deep-step"><b>Load profile:</b> the OS loads the profile associated with that user account.</div>
+</div>
+<table class="deep-table"><thead><tr><th>Account type</th><th>Permission level</th><th>Typical abilities from the lesson</th></tr></thead><tbody>
+<tr><td><b>Administrator</b></td><td>Highest</td><td>Create/manage accounts; install/manage applications; change global settings that apply to all users.</td></tr>
+<tr><td><b>Standard user</b></td><td>Everyday permissions</td><td>Use installed applications; use their own login details; save personalised desktop settings.</td></tr>
+</tbody></table>
+<p>The OS creates a <b>user profile</b> for each account. The slide lists desktop background, notification settings and Windows colour scheme as settings. It may also contain personal information such as saved passwords and internet browsing history.</p>
+<div class="deep-callout"><b>Remember:</b> Administrator = highest privileges. Standard user = everyday computer use. The course notes that a computer should have at least one administrator account.</div>
+</section>
 
-  <div class="guide-panel" id="g6">
-    <div class="guide-grid">
-      <article class="guide-card"><h3>Topic 13 overview · Virtualization and Cloud Computing</h3><p>Virtualization allows multiple virtual machines (VMs), each with its own operating system, to run at the same time on one physical machine.</p><ul><li>Benefits: power saving, hardware consolidation, easier system management/security, and research.</li><li>A hypervisor manages the interaction between the physical host and guest operating systems.</li><li>Cloud computing delivers computing resources over the internet on demand; virtualization is a key technology behind it.</li></ul></article>
-      <article class="guide-card"><h3>1. Key virtualization terms</h3><ul><li><b>Host:</b> the physical computer that runs the virtual machines.</li><li><b>Guest:</b> the operating system running inside a virtual machine.</li><li><b>Hypervisor:</b> the software layer that manages virtual machines and their access to hardware.</li><li><b>Snapshot / checkpoint:</b> saves the VM’s state at that moment so it can be restored later.</li></ul><div class="callout">Examples named in the slides include VMware, Microsoft Hyper-V and Oracle VM VirtualBox.</div></article>
-      <article class="guide-card"><h3>2. Client-side virtualization and setup</h3><p>Client-side virtualization means running a VM on your local system, whether its VM file is stored locally or on a central server accessed through the network.</p><ol><li>Check hardware virtualization support and resource requirements.</li><li>Install a hypervisor.</li><li>Create and configure the VM’s virtual hardware for the guest OS.</li><li>Start the VM and install the guest operating system.</li></ol><p>CPU support includes <b>Intel VT-x</b> and <b>AMD-V</b>.</p></article>
-      <article class="guide-card"><h3>3. Plan RAM, storage and networks</h3><ul><li><b>RAM:</b> each VM needs memory like a physical computer. The host needs enough RAM for its running VMs.</li><li><b>Storage:</b> VM files can range from megabytes to hundreds of gigabytes. Snapshots and checkpoints need extra space.</li><li><b>Internal networking:</b> VMs can communicate with each other without an internet connection.</li><li><b>Bridged networking:</b> the VM connects to the real network and accesses the same network as the host.</li><li><b>Virtual switch:</b> connects VMs like a physical switch connects computers. A VM can also have no networking.</li></ul></article>
-      <article class="guide-card"><h3>4. Server-side virtualization and hypervisor types</h3><ul><li><b>Server-side virtualization:</b> server workloads such as web and email services run as virtual machines.</li><li><b>Type 1 / bare-metal:</b> hypervisor runs directly on the physical hardware, with no host OS underneath.</li><li><b>Type 2:</b> hypervisor runs on top of an existing host operating system.</li><li><b>VMware ESXi</b> is the bare-metal / Type 1 example in the slides; VMware Workstation and VirtualBox are Type 2 examples.</li></ul></article>
-      <article class="guide-card"><h3>5. Cloud computing and service models</h3><p>Cloud computing provides servers, storage, databases, networking, software and applications over the internet on demand, without requiring the user to own local infrastructure.</p><div class="wide"><table class="mini-table"><tr><th>Model</th><th>What it provides</th><th>Examples from slides</th></tr><tr><td><b>IaaS</b></td><td>Infrastructure capacity: servers, storage and networks for rent.</td><td>Amazon S3, EC2, Google Compute Engine</td></tr><tr><td><b>PaaS</b></td><td>Application runtime plus development and deployment tools.</td><td>Google App Engine, Red Hat OpenShift, Azure, AWS, Heroku</td></tr><tr><td><b>SaaS</b></td><td>Ready-to-use application software.</td><td>Gmail, Office 365, Google Docs, Dropbox</td></tr></table></div><div class="callout">Memory aid: IaaS = infrastructure; PaaS = developer platform; SaaS = software application.</div></article>
-      <article class="guide-card"><h3>6. Cloud deployment types</h3><ul><li><b>Public cloud:</b> services are delivered over the internet by a third-party provider. Example: AWS EC2 or S3.</li><li><b>Private cloud:</b> services are managed and provided within the organization’s LAN. Example in the slides: HP Data Centers.</li><li><b>Hybrid cloud:</b> combines public and private cloud services. Slide example: ERP application in a private cloud, Sales and Email in a public cloud.</li></ul></article>
-      <article class="guide-card" style="grid-column:1/-1"><h3>Your Topic 13 final exam result</h3><div class="formula">27 / 30 correct · 90%</div><p>You completed the 30-question final exam. Your six lesson checks were also all correct: <b>6 / 6 · 100%</b>.</p><p><b>Review these three missed concepts:</b></p><ul><li><b>Q9 · RAM:</b> each VM needs RAM comparable to a physical computer.</li><li><b>Q19 · Type 1 hypervisor:</b> it runs directly on physical hardware (bare metal).</li><li><b>Q24 · Snapshot:</b> it saves the VM’s state at that moment so you can return to it later.</li></ul><div class="callout">Great work: 90% on the final exam. Use the Topic 13 practice and full-topic exam buttons to reinforce the concepts.</div></article>
-    </div>
-  </div>
+<section class="deep-section">
+<h3>2. Create, configure and edit a local user account</h3>
+<h4>Create a local account — Windows 10 route in your slides</h4>
+<svg class="deep-diagram" viewBox="0 0 760 220" role="img" aria-label="Windows local user account creation steps">
+<rect class="d-box" x="70" y="7" width="620" height="32" rx="7"/><text x="88" y="28" class="d-bold">1. Start → Settings → Accounts</text><rect class="d-box" x="70" y="47" width="620" height="32" rx="7"/><text x="88" y="68" class="d-bold">2. Add someone else to this PC</text><rect class="d-box" x="70" y="87" width="620" height="32" rx="7"/><text x="88" y="108" class="d-bold">3. I don't have this person's sign-in information</text><rect class="d-box" x="70" y="127" width="620" height="32" rx="7"/><text x="88" y="148" class="d-bold">4. Add a user without a Microsoft account</text><rect class="d-box" x="70" y="167" width="620" height="32" rx="7"/><text x="88" y="188" class="d-bold">5. Enter username, password and security answers</text>
+</svg>
+<ol><li>Choose Start → Settings → Accounts.</li><li>Select <b>Add someone else to this PC</b>.</li><li>Choose <b>I don't have this person's sign-in information</b>.</li><li>Choose <b>Add a user without a Microsoft account</b>.</li><li>Enter a username and password, then answer the security questions.</li></ol>
+<h4>Change a user's account type</h4>
+<p>Start → Settings → Accounts → Family & other users → select the account → <b>Change account type</b> → choose Standard or Administrator → OK.</p>
+<h4>Edit local account properties</h4>
+<p>The course route is Computer Management → System Tools → Local Users and Groups → Users. Right-click the account and choose <b>Properties</b>. Another route shown in the slides is Windows + R, then type <code>netplwiz</code>.</p>
+<div class="deep-callout warn"><b>Safety reminder:</b> do not give administrator rights to every user just for convenience. Protect administrator credentials and use the least privilege needed for a task.</div>
+</section>
 
+<section class="deep-section">
+<h3>3. Install application software and understand installer packages</h3>
+<p>An <b>application</b> is a software program designed to perform a specific function or set of functions for a user.</p>
+<h4>Where can software come from?</h4>
+<ul><li>A developer's official website or repository.</li><li>Removable media such as CD, DVD, Blu-ray disc or USB flash drive.</li><li>Other trusted distribution methods approved by the organisation.</li></ul>
+<p>An installer package may be a compressed file or a self-installing executable. The course lists possible contents such as:</p>
+<ul><li><b>Executable files:</b> files that run the installation or application.</li><li><b>Device drivers:</b> software that helps the OS communicate with hardware.</li><li><b>Help and library files:</b> supporting information and code needed by the application.</li><li><b>Registry files:</b> configuration information used by Windows applications.</li><li><b>Executable or batch files:</b> may automate parts of the installation.</li></ul>
+<svg class="deep-diagram" viewBox="0 0 760 165" role="img" aria-label="Installer package contains executables, drivers, help libraries and registry information">
+<rect class="d-box" x="18" y="36" width="160" height="88" rx="10"/><text x="98" y="75" text-anchor="middle" class="d-bold">Installer</text><text x="98" y="98" text-anchor="middle">package</text>
+<path class="d-line" d="M180 80H245M245 80V26M245 80V136M245 26H285M245 80H285M245 136H285"/>
+<rect class="d-box pale" x="290" y="8" width="190" height="38" rx="7"/><text x="385" y="32" text-anchor="middle">Executable files</text><rect class="d-box pale" x="290" y="62" width="190" height="38" rx="7"/><text x="385" y="86" text-anchor="middle">Drivers / libraries</text><rect class="d-box pale" x="290" y="116" width="190" height="38" rx="7"/><text x="385" y="140" text-anchor="middle">Help / registry</text>
+<path class="d-line" d="M482 27H522M482 81H522M482 135H522"/><rect class="d-box" x="526" y="37" width="214" height="88" rx="10"/><text x="633" y="75" text-anchor="middle" class="d-bold">Install and</text><text x="633" y="99" text-anchor="middle" class="d-bold">configure app</text>
+</svg>
+<div class="deep-callout warn"><b>Safety rule:</b> install applications only from trusted sources. Avoid unknown download sites and unexpected installers.</div>
+</section>
+
+<section class="deep-section">
+<h3>4. Why and how to update application software</h3>
+<p>Developers release updates after software is first published. Updates can:</p>
+<ul><li>Fix bugs or errors.</li><li>Improve security.</li><li>Add or enhance features.</li><li>Correct inaccuracies or compatibility problems.</li></ul>
+<p>Some applications — including certain cloud applications and antivirus tools — update automatically. For manual updates, check the application's built-in update feature or the vendor's official website.</p>
+<h4>Windows update path shown in the PowerPoint (Windows 10)</h4>
+<div class="deep-formula">Start → Settings → Update and Security → Check for updates</div>
+<p>Wait for the check to finish, then install any available updates. Some updates require a restart.</p>
+<h4>macOS update path shown in the PowerPoint</h4>
+<div class="deep-formula">Apple menu → About This Mac → Software Update</div>
+<p>Wait for the check, select Show Details if required, then Install.</p>
+<div class="deep-callout">Exam questions may use the exact Windows 10 menu names shown in the slide. Newer Windows versions can use different labels or locations.</div>
+</section>
+
+<section class="deep-section">
+<h3>5. Troubleshoot application software — follow a process</h3>
+<p>An application may display an error because a required file is missing, an OS component is not interacting correctly with the application, or required hardware is absent. Work through the steps methodically instead of changing settings randomly.</p>
+<svg class="deep-diagram" viewBox="0 0 760 365" role="img" aria-label="Nine step troubleshooting sequence">
+<rect class="d-box" x="60" y="5" width="640" height="30" rx="6"/><text x="75" y="25" class="d-bold">1. Read error; check application help and developer support</text><rect class="d-box" x="60" y="43" width="640" height="30" rx="6"/><text x="75" y="63" class="d-bold">2. Close unused applications; check available memory</text><rect class="d-box" x="60" y="81" width="640" height="30" rx="6"/><text x="75" y="101" class="d-bold">3. Restart the application or computer</text><rect class="d-box" x="60" y="119" width="640" height="30" rx="6"/><text x="75" y="139" class="d-bold">4. Check application and OS updates</text><rect class="d-box" x="60" y="157" width="640" height="30" rx="6"/><text x="75" y="177" class="d-bold">5. Scan for malware</text><rect class="d-box" x="60" y="195" width="640" height="30" rx="6"/><text x="75" y="215" class="d-bold">6. Reinstall from a trusted source if needed</text><rect class="d-box" x="60" y="233" width="640" height="30" rx="6"/><text x="75" y="253" class="d-bold">7. Review recent changes; back up before reverting</text><rect class="d-box" x="60" y="271" width="640" height="30" rx="6"/><text x="75" y="291" class="d-bold">8. Check whether firewall rules block network access</text><rect class="d-box" x="60" y="309" width="640" height="30" rx="6"/><text x="75" y="329" class="d-bold">9. Use Safe Mode to isolate background software or drivers</text>
+</svg>
+<ol><li><b>Read the error message.</b> Check application help documentation and the developer website for known errors and corrective steps.</li><li><b>Free system memory.</b> Close applications that are not needed. Task Manager (Windows), Activity Monitor (macOS) or <code>top</code> (Linux) can help identify resource use. End an unresponsive task if appropriate.</li><li><b>Restart.</b> Restart the application or computer to clear temporary issues.</li><li><b>Check updates.</b> Ensure the application and operating system are up to date.</li><li><b>Scan for malware.</b> Use a trusted security tool such as Windows Security.</li><li><b>Reinstall if needed.</b> Uninstall and reinstall from a trusted source if program files are damaged or missing.</li><li><b>Review recent changes.</b> A recent hardware or software change may be related. Back up data before reverting it. The course mentions restore points or snapshots.</li><li><b>Check firewall rules.</b> A firewall may block network content or permissions. Do not casually disable it; consult the administrator if needed.</li><li><b>Try Safe Mode.</b> Restart in Safe Mode to help determine whether background software or drivers are causing the issue.</li></ol>
+<div class="deep-callout warn"><b>Must remember:</b> before reverting a hardware or software change, back up your data. Disabling the firewall should not be a casual troubleshooting shortcut.</div>
+</section>
+
+<section class="deep-section">
+<h3>6. Device drivers — what they do</h3>
+<p>A <b>device driver</b> is special software that controls a specific hardware device. It acts as a translator between the device and the operating system (and applications using it).</p>
+<svg class="deep-diagram" viewBox="0 0 760 165" role="img" aria-label="Device driver sits between the operating system and hardware device">
+<rect class="d-box pale" x="10" y="38" width="170" height="74" rx="9"/><text x="95" y="80" text-anchor="middle" class="d-bold">Application</text><path class="d-line" d="M181 75H196M189 68L196 75L189 82"/><rect class="d-box pale" x="198" y="38" width="170" height="74" rx="9"/><text x="283" y="80" text-anchor="middle" class="d-bold">Operating system</text><path class="d-line" d="M181 75H196M189 68L196 75L189 82"/><rect class="d-box" x="386" y="38" width="170" height="74" rx="9"/><text x="471" y="80" text-anchor="middle" class="d-bold">Device driver</text><path class="d-line" d="M181 75H196M189 68L196 75L189 82"/><rect class="d-box pale" x="574" y="38" width="170" height="74" rx="9"/><text x="659" y="80" text-anchor="middle" class="d-bold">Hardware device</text>
+<text x="18" y="145">The driver translates instructions so the OS can communicate with the hardware.</text>
+</svg>
+<ul><li>Drivers are hardware-specific. Two graphics cards may need different drivers even though they perform similar functions.</li><li>Examples include printers, scanners and graphics cards.</li><li>Drivers may come on installation media, be embedded with the device package or be downloaded from the manufacturer's support website.</li></ul>
+<div class="deep-callout">Manufacturer support websites are a recommended place to find updated drivers and compatibility information.</div>
+</section>
+
+<section class="deep-section">
+<h3>7. Device Manager — update or reinstall a driver</h3>
+<div class="deep-formula">Windows + R → devmgmt.msc → OK</div>
+<h4>Update a driver</h4>
+<ol><li>Open Device Manager.</li><li>Right-click the device.</li><li>Choose <b>Update driver</b>.</li><li>Choose <b>Search automatically for updated driver software</b>.</li><li>If no suitable driver is found, check the device manufacturer's website.</li></ol>
+<h4>Reinstall a driver</h4>
+<ol><li>Open Device Manager.</li><li>Right-click the device and choose <b>Uninstall device</b>.</li><li>Restart the computer.</li><li>Windows attempts to reinstall the driver.</li></ol>
+<table class="deep-table"><thead><tr><th>Action</th><th>What you select</th><th>Next step</th></tr></thead><tbody><tr><td>Update</td><td>Update driver</td><td>Search automatically or browse to a trusted driver.</td></tr><tr><td>Reinstall</td><td>Uninstall device</td><td>Restart; Windows attempts to reinstall the driver.</td></tr></tbody></table>
+</section>
+
+<section class="deep-section">
+<h3>8. Plug and Play (PnP) and hot plug / hot swap</h3>
+<p><b>Plug and Play (PnP)</b> is hardware and software support that lets a computer detect, discover, install and prepare a connected device for use with little or no manual intervention.</p>
+<ul><li>PnP devices can be recognised when connected.</li><li>They normally do not require the user to manually configure every driver/interface step.</li><li><b>Hot plug / hot swap</b> means a supported device can be connected or removed without shutting down or restarting the computer.</li></ul>
+<table class="deep-table"><thead><tr><th>Examples in slides</th><th>Use / role</th></tr></thead><tbody><tr><td>USB devices</td><td>Keyboard, mouse, flash drive and external storage.</td></tr><tr><td>IEEE 1394 FireWire</td><td>Legacy data connection.</td></tr><tr><td>Thunderbolt</td><td>Modern high-speed peripherals and storage.</td></tr></tbody></table>
+<p>The lesson explains that BIOS helps the OS configure PnP devices and that drivers are loaded into system memory during startup.</p>
+<div class="deep-callout warn"><b>Don't mix these terms:</b> PnP helps detect/configure a device. Hot plugging describes connecting or removing supported hardware while the system remains powered on.</div>
+</section>
+
+<section class="deep-section">
+<h3>9. Firewalls — definition, purpose and types</h3>
+<p>A <b>firewall</b> is the gatekeeper for a network. It checks data entering and leaving the network and uses a security policy/rules to decide whether traffic is allowed or blocked.</p>
+<svg class="deep-diagram" viewBox="0 0 760 190" role="img" aria-label="Firewall filters traffic between an external network and internal network">
+<rect class="d-box pale" x="18" y="43" width="174" height="90" rx="10"/><text x="105" y="80" text-anchor="middle" class="d-bold">External</text><text x="105" y="103" text-anchor="middle">Internet / network</text>
+<path class="d-line" d="M194 88H277M269 80L277 88L269 96"/>
+<rect class="d-box" x="281" y="30" width="190" height="118" rx="10"/><text x="376" y="75" text-anchor="middle" class="d-bold">FIREWALL</text><text x="376" y="100" text-anchor="middle">Check rules</text><text x="376" y="124" text-anchor="middle">Allow / Block</text>
+<path class="d-line" d="M473 88H556M548 80L556 88L548 96"/>
+<rect class="d-box pale" x="560" y="43" width="182" height="90" rx="10"/><text x="651" y="80" text-anchor="middle" class="d-bold">Internal</text><text x="651" y="103" text-anchor="middle">Organisation LAN</text>
+<text x="18" y="174">Traffic is checked in both directions using the firewall policy.</text>
+</svg>
+<p>A firewall can help protect against:</p><ul><li>Unwanted data.</li><li>Malicious data.</li><li>Unauthorized remote access.</li><li>Inappropriate content.</li></ul>
+<table class="deep-table"><thead><tr><th>Type</th><th>What it is</th><th>Where it can operate</th></tr></thead><tbody><tr><td><b>Hardware-based</b></td><td>A physical network device.</td><td>Between an internal network and an external network/gateway.</td></tr><tr><td><b>Software-based</b></td><td>Firewall software installed on a device.</td><td>Desktop computer, laptop or phone.</td></tr></tbody></table>
+</section>
+
+<section class="deep-section">
+<h3>10. Firewall rules and filters — examples to understand</h3>
+<table class="deep-table"><thead><tr><th>Rule/filter type</th><th>What it checks</th><th>Course-style example</th></tr></thead><tbody>
+<tr><td>Source / destination</td><td>Where data comes from or where it is going.</td><td>Allow only email from <code>abc.inc</code> to reach Finance.</td></tr>
+<tr><td>Content filtering</td><td>Type/content of the message or data.</td><td>Block messages containing video or audio attachments.</td></tr>
+<tr><td>Port / protocol filtering</td><td>Network port or protocol used.</td><td>Block FTP requests entering or leaving the network.</td></tr>
+<tr><td>Outgoing access rule</td><td>Who can send data or access external services.</td><td>Only top management may access personal email through the organisation network.</td></tr>
+</tbody></table>
+<div class="deep-callout"><b>Three firewall functions to memorise:</b> check traffic → decide what is allowed → block what is not allowed.</div>
+</section>
+
+<section class="deep-section">
+<h3>11. Must-memorise exam checklist</h3>
+<div class="deep-memory-grid">
+<div><b>Accounts</b><span>Administrator = highest permissions; standard = everyday use.</span></div>
+<div><b>User profile</b><span>Personal settings and information such as saved passwords/history.</span></div>
+<div><b>Updates</b><span>Fix bugs, improve security, enhance features.</span></div>
+<div><b>Troubleshooting</b><span>Read error, close apps/free memory, restart, update, scan, reinstall, back up, check firewall, Safe Mode.</span></div>
+<div><b>Driver</b><span>Translator between OS and hardware; device-specific.</span></div>
+<div><b>Device Manager</b><span>devmgmt.msc; Update driver; Uninstall device then restart.</span></div>
+<div><b>PnP</b><span>Detect/discover/install/prepare connected devices.</span></div>
+<div><b>Firewall</b><span>Gatekeeper: allow or block traffic by rules.</span></div>
+</div>
+</section>
+
+<section class="deep-section">
+<h3>12. Knowledge checks</h3>
+<details class="deep-check"><summary>Check 1 · Which account type has the highest permission level?</summary><p><b>Answer: Administrator.</b></p></details>
+<details class="deep-check"><summary>Check 2 · Which tool can close an unresponsive application?</summary><p><b>Answer: Task Manager.</b> Device Manager is for hardware devices and drivers.</p></details>
+<details class="deep-check"><summary>Check 3 · What does a driver do?</summary><p><b>Answer:</b> It translates between the OS and a hardware device so they can communicate.</p></details>
+<details class="deep-check"><summary>Check 4 · What is PnP?</summary><p><b>Answer:</b> Hardware/software support that detects and prepares a connected device with little or no manual intervention.</p></details>
+<details class="deep-check"><summary>Check 5 · What are the two main firewall types in the lesson?</summary><p><b>Answer:</b> Hardware-based and software-based.</p></details>
+<details class="deep-check"><summary>Check 6 · Which type of filtering can block FTP requests?</summary><p><b>Answer:</b> Port and protocol filtering.</p></details>
+</section>
+<section class="deep-end"><h3>Final revision checklist</h3><p>Know account permission levels and profile contents; reproduce the local-user creation path; explain trusted software installation and updates; follow the troubleshooting sequence; define a device driver; update/reinstall through Device Manager; explain PnP and hot swapping; and distinguish firewall types and filtering rules.</p></section>
+<section class="deep-section"><h3>Your Module 12 final exam result</h3><div class="deep-answer">28 / 30 · 93.3%</div><p>The two questions to revisit are Q3 (Task Manager closes an unresponsive application) and Q17 (back up data before reverting hardware/software changes). Your saved 30-question review is shown below.</p><div id="m12Review"></div></section>
+</div>
+</div>
+
+<div class="guide-panel" id="g6">
+<div class="deep-reading">
+<section class="deep-section">
+<h3>Topic 13 · Virtualization and Cloud Computing — complete reading guide</h3>
+<p class="deep-lead">This topic explains how one physical computer can run multiple virtual machines, how hypervisors manage those machines, how server-side and client-side virtualization differ, and how cloud services are delivered over the internet.</p>
+<div class="deep-callout"><b>Learning targets:</b> define virtualization, VM, host, guest, hypervisor and snapshot; describe client-side VM setup and resources; compare internal and bridged networking; distinguish Type 1 and Type 2 hypervisors; define cloud computing; compare IaaS, PaaS and SaaS; and explain public, private and hybrid clouds.</div>
+</section>
+
+<section class="deep-section">
+<h3>1. What is virtualization?</h3>
+<p><b>Virtualization</b> uses software to create a virtual version of a computer or computing resource. It allows a single physical machine to run multiple <b>virtual machines (VMs)</b> at the same time. Each VM can have its own operating system and applications.</p>
+<svg class="deep-diagram" viewBox="0 0 760 250" role="img" aria-label="One physical host runs three virtual machines with independent guest operating systems">
+<rect class="d-box" x="18" y="15" width="724" height="50" rx="9"/><text x="380" y="46" text-anchor="middle" class="d-bold">PHYSICAL COMPUTER / HOST HARDWARE</text>
+<rect class="d-box pale" x="18" y="77" width="724" height="34" rx="8"/><text x="380" y="100" text-anchor="middle">Hypervisor manages the virtual machines</text>
+<rect class="d-box" x="30" y="129" width="220" height="100" rx="10"/><text x="140" y="153" text-anchor="middle" class="d-bold">VM 1</text><rect class="d-box pale" x="47" y="165" width="186" height="47" rx="7"/><text x="140" y="194" text-anchor="middle">Guest OS + apps</text><rect class="d-box" x="277" y="129" width="220" height="100" rx="10"/><text x="387" y="153" text-anchor="middle" class="d-bold">VM 2</text><rect class="d-box pale" x="294" y="165" width="186" height="47" rx="7"/><text x="387" y="194" text-anchor="middle">Guest OS + apps</text><rect class="d-box" x="524" y="129" width="220" height="100" rx="10"/><text x="634" y="153" text-anchor="middle" class="d-bold">VM 3</text><rect class="d-box pale" x="541" y="165" width="186" height="47" rx="7"/><text x="634" y="194" text-anchor="middle">Guest OS + apps</text>
+</svg>
+<h4>Benefits identified in the slides</h4>
+<ul><li><b>Power saving:</b> fewer physical machines may be needed for the same workloads.</li><li><b>Hardware consolidation:</b> several workloads can share one physical server.</li><li><b>System management and security:</b> VMs can make some management tasks and isolation easier.</li><li><b>Research:</b> different operating systems or configurations can be tested in separate VMs.</li></ul>
+</section>
+
+<section class="deep-section">
+<h3>2. Terms you must know</h3>
+<table class="deep-table"><thead><tr><th>Term</th><th>Meaning</th><th>Memory clue</th></tr></thead><tbody>
+<tr><td><b>Host</b></td><td>The physical computer that runs VMs.</td><td>Host = real machine.</td></tr>
+<tr><td><b>Guest OS</b></td><td>The OS installed inside a VM.</td><td>Guest = inside the VM.</td></tr>
+<tr><td><b>Virtual machine</b></td><td>A software-defined computer with virtual hardware and its own OS.</td><td>Computer made in software.</td></tr>
+<tr><td><b>Hypervisor</b></td><td>Software that creates/manages VMs and coordinates access to physical hardware.</td><td>VM manager.</td></tr>
+<tr><td><b>Snapshot / checkpoint</b></td><td>Captures a VM's state at a moment so you can return to that state later.</td><td>Save point for VM state.</td></tr>
+<tr><td><b>Virtual switch</b></td><td>Connects VMs on a virtual network, like a physical switch connects computers.</td><td>Network switch in software.</td></tr>
+</tbody></table>
+<p>Examples named in the slides include VMware, Microsoft Hyper-V and Oracle VM VirtualBox.</p>
+</section>
+
+<section class="deep-section">
+<h3>3. Client-side virtualization — create a VM</h3>
+<p><b>Client-side virtualization</b> means the VM runs on your local computer. Its VM files may be stored on that computer or on a central server accessed over the network.</p>
+<svg class="deep-diagram" viewBox="0 0 760 260" role="img" aria-label="Four steps for creating a client-side virtual machine">
+<rect class="d-box" x="58" y="12" width="644" height="43" rx="8"/><circle cx="86" cy="34" r="14" fill="#275dad"/><text x="86" y="39" text-anchor="middle" style="fill:white;font-weight:800">1</text><text x="113" y="39" class="d-bold">Check hardware virtualization support and resources</text><rect class="d-box" x="58" y="70" width="644" height="43" rx="8"/><circle cx="86" cy="92" r="14" fill="#275dad"/><text x="86" y="97" text-anchor="middle" style="fill:white;font-weight:800">2</text><text x="113" y="97" class="d-bold">Install a hypervisor</text><rect class="d-box" x="58" y="128" width="644" height="43" rx="8"/><circle cx="86" cy="150" r="14" fill="#275dad"/><text x="86" y="155" text-anchor="middle" style="fill:white;font-weight:800">3</text><text x="113" y="155" class="d-bold">Create and configure the VM's virtual hardware</text><rect class="d-box" x="58" y="186" width="644" height="43" rx="8"/><circle cx="86" cy="208" r="14" fill="#275dad"/><text x="86" y="213" text-anchor="middle" style="fill:white;font-weight:800">4</text><text x="113" y="213" class="d-bold">Start the VM and install the guest OS</text>
+</svg>
+<ol><li><b>Check hardware support and resources.</b> The CPU must support hardware virtualization and the computer must have enough RAM and storage.</li><li><b>Install a hypervisor.</b> This software creates and manages VMs.</li><li><b>Create/configure virtual hardware.</b> Choose virtual CPU, RAM, storage, network and other settings.</li><li><b>Start the VM and install a guest OS.</b> The VM boots from installation media much like a physical computer.</li></ol>
+<h4>CPU hardware virtualization support</h4><div class="deep-formula">Intel VT-x</div><div class="deep-formula">AMD-V</div>
+<p>The slides identify Intel VT-x and AMD-V as CPU features that support hardware virtualization.</p>
+</section>
+
+<section class="deep-section">
+<h3>4. Resource planning — RAM and storage</h3>
+<h4>RAM is the key concern</h4>
+<p>The course stresses that <b>each VM needs as much RAM as a physical computer</b> for the guest OS and workloads it runs. The host must have enough total memory for its own operation plus the memory assigned to active VMs.</p>
+<div class="deep-callout warn"><b>Exam answer:</b> each VM needs RAM comparable to a physical computer. A VM does not avoid the need for memory simply because its disk is virtual.</div>
+<h4>Storage requirements</h4>
+<ul><li>VM files contain virtual disks, configuration and installed guest data; they can become large.</li><li>Snapshots/checkpoints can require additional storage.</li><li>Plan free disk space before creating or copying VMs.</li></ul>
+</section>
+
+<section class="deep-section">
+<h3>5. VM networking — internal, bridged and no networking</h3>
+<svg class="deep-diagram" viewBox="0 0 760 285" role="img" aria-label="Internal networking connects VMs only; bridged networking connects a VM to the same physical LAN as the host">
+<text x="20" y="20" class="d-bold">INTERNAL NETWORKING</text><rect class="d-box" x="18" y="32" width="345" height="220" rx="10"/><rect class="d-box pale" x="42" y="65" width="112" height="55" rx="8"/><text x="98" y="99" text-anchor="middle">VM A</text><rect class="d-box pale" x="225" y="65" width="112" height="55" rx="8"/><text x="281" y="99" text-anchor="middle">VM B</text><path class="d-line" d="M155 93H224"/><text x="194" y="150" text-anchor="middle">Virtual switch</text><text x="194" y="192" text-anchor="middle">VMs can communicate</text><text x="194" y="215" text-anchor="middle">No internet connection</text>
+<text x="405" y="20" class="d-bold">BRIDGED NETWORKING</text><rect class="d-box" x="400" y="32" width="342" height="220" rx="10"/><rect class="d-box pale" x="423" y="65" width="112" height="55" rx="8"/><text x="479" y="99" text-anchor="middle">VM</text><path class="d-line" d="M536 93H586"/><rect class="d-box pale" x="590" y="65" width="128" height="55" rx="8"/><text x="654" y="99" text-anchor="middle">LAN / router</text><text x="571" y="150" text-anchor="middle">Same real network as host</text><text x="571" y="192" text-anchor="middle">LAN / Internet access</text><text x="571" y="215" text-anchor="middle">Depends on network setup</text>
+<text x="20" y="276">No networking: no network connection is assigned to the VM.</text>
+</svg>
+<table class="deep-table"><thead><tr><th>Option</th><th>What happens</th><th>Remember</th></tr></thead><tbody>
+<tr><td><b>Internal</b></td><td>VMs communicate with each other without an internet connection.</td><td>VM-to-VM network.</td></tr>
+<tr><td><b>Bridged</b></td><td>VM connects to the real network and accesses the same network as the host.</td><td>VM appears on the host's LAN.</td></tr>
+<tr><td><b>Virtual switch</b></td><td>Software switch connects VMs on a virtual network.</td><td>Connects virtual machines.</td></tr>
+<tr><td><b>No networking</b></td><td>No network connection is assigned.</td><td>No network communication.</td></tr>
+</tbody></table>
+</section>
+
+<section class="deep-section">
+<h3>6. Server-side virtualization and hypervisor types</h3>
+<p>Server-side virtualization runs server workloads — for example web and email services — as VMs rather than assigning one physical server to each workload.</p>
+<div class="deep-mini-grid"><div class="deep-mini"><b>TYPE 1 · BARE-METAL</b><span>The hypervisor runs directly on physical hardware. There is no separate host OS underneath it.</span></div><div class="deep-mini"><b>TYPE 2 · HOSTED</b><span>The hypervisor runs as software on top of an existing host operating system.</span></div></div>
+<svg class="deep-diagram" viewBox="0 0 760 225" role="img" aria-label="Type 1 hypervisor on hardware compared with Type 2 hypervisor on a host OS">
+<text x="20" y="19" class="d-bold">TYPE 1 · BARE METAL</text>
+<rect class="d-box pale" x="18" y="31" width="333" height="43" rx="7"/><text x="184" y="58" text-anchor="middle" class="d-bold">VMs / guest OSs</text><rect class="d-box" x="18" y="86" width="333" height="43" rx="7"/><text x="184" y="113" text-anchor="middle" class="d-bold">Type 1 hypervisor</text><rect class="d-box pale" x="18" y="141" width="333" height="43" rx="7"/><text x="184" y="168" text-anchor="middle" class="d-bold">Physical hardware</text>
+<text x="408" y="19" class="d-bold">TYPE 2 · HOSTED</text>
+<rect class="d-box pale" x="404" y="31" width="336" height="34" rx="7"/><text x="572" y="53" text-anchor="middle" class="d-bold">VMs / guest OSs</text><rect class="d-box" x="404" y="73" width="336" height="34" rx="7"/><text x="572" y="95" text-anchor="middle" class="d-bold">Type 2 hypervisor</text><rect class="d-box pale" x="404" y="115" width="336" height="34" rx="7"/><text x="572" y="137" text-anchor="middle" class="d-bold">Host operating system</text><rect class="d-box pale" x="404" y="157" width="336" height="34" rx="7"/><text x="572" y="179" text-anchor="middle" class="d-bold">Physical hardware</text>
+</svg>
+<table class="deep-table"><thead><tr><th>Type</th><th>Where it runs</th><th>Examples from the slides</th></tr></thead><tbody><tr><td>Type 1</td><td>Directly on physical hardware.</td><td>VMware ESXi.</td></tr><tr><td>Type 2</td><td>On top of a host OS.</td><td>VMware Workstation and Oracle VM VirtualBox.</td></tr></tbody></table>
+<div class="deep-callout"><b>Memorise:</b> Type 1 = bare metal = no host OS underneath. Type 2 = hosted = runs on top of a host OS.</div>
+</section>
+
+<section class="deep-section">
+<h3>7. Cloud computing — what does the cloud provide?</h3>
+<p><b>Cloud computing</b> is the delivery of computing resources — servers, storage, databases, networking, software and applications — over the internet. Users access these resources on demand without owning and maintaining all local infrastructure themselves.</p>
+<p>The cloud is not just online file storage. It can also provide servers, processing power, networks, databases and application environments. The slides identify virtualization as a key technology at the heart of cloud computing.</p>
+<svg class="deep-diagram" viewBox="0 0 760 180" role="img" aria-label="User requests cloud computing resources from a provider">
+<rect class="d-box pale" x="18" y="44" width="150" height="90" rx="10"/><text x="93" y="79" text-anchor="middle" class="d-bold">User / business</text><text x="93" y="103" text-anchor="middle">requests resources</text><path class="d-line" d="M170 88H248"/><path class="d-line" d="M240 80L248 88L240 96"/>
+<path class="d-box" d="M278 61C278 42 297 27 320 34C331 9 369 10 382 33C408 20 440 39 438 63C458 68 459 103 434 111H299C270 110 262 80 278 61Z"/><text x="357" y="78" text-anchor="middle" class="d-bold">Cloud provider</text><text x="357" y="99" text-anchor="middle">On-demand services</text>
+<path class="d-line" d="M460 88H532"/><path class="d-line" d="M524 80L532 88L524 96"/><rect class="d-box pale" x="536" y="28" width="206" height="122" rx="10"/><text x="639" y="52" text-anchor="middle" class="d-bold">Resources</text><text x="639" y="78" text-anchor="middle">Servers · Storage</text><text x="639" y="100" text-anchor="middle">Databases · Network</text><text x="639" y="122" text-anchor="middle">Software · Apps</text>
+</svg>
+</section>
+
+<section class="deep-section">
+<h3>8. Cloud service models — IaaS, PaaS and SaaS</h3>
+<p>The easiest way to separate the models is to ask what the provider supplies and what the customer uses.</p>
+<table class="deep-table"><thead><tr><th>Model</th><th>Plain meaning</th><th>What it provides (course view)</th><th>Examples from slides</th></tr></thead><tbody>
+<tr><td><b>IaaS</b><br>Infrastructure as a Service</td><td>Rent infrastructure.</td><td>Servers/processing, storage and networking. The user manages the OS and applications.</td><td>Amazon EC2, Amazon S3, Google Compute Engine.</td></tr>
+<tr><td><b>PaaS</b><br>Platform as a Service</td><td>Use a platform to build and deploy apps.</td><td>Runtime environment plus development/deployment tools; provider also manages OS and underlying infrastructure.</td><td>Google App Engine, Red Hat OpenShift, Microsoft Azure, AWS, Heroku.</td></tr>
+<tr><td><b>SaaS</b><br>Software as a Service</td><td>Use a ready-made app.</td><td>Application software, OS, hardware and network are provided.</td><td>Gmail, Office 365, Google Docs/Sheets/Slides, Dropbox.</td></tr>
+</tbody></table>
+<div class="deep-callout"><b>Memory trick:</b> IaaS = rent infrastructure; PaaS = platform for developers; SaaS = ready-to-use software.</div>
+<h4>Provider responsibility — simplified course model</h4>
+<table class="deep-table"><thead><tr><th>Layer</th><th>IaaS</th><th>PaaS</th><th>SaaS</th></tr></thead><tbody>
+<tr><td>Application software</td><td>Customer</td><td>Customer's app</td><td>Provider</td></tr>
+<tr><td>Operating system</td><td>Customer</td><td>Provider</td><td>Provider</td></tr>
+<tr><td>Hardware / network</td><td>Provider</td><td>Provider</td><td>Provider</td></tr>
+</tbody></table>
+<p>This is a simplified way to remember the course slide: SaaS supplies the application and underlying stack; PaaS supplies the application platform and underlying stack; IaaS supplies infrastructure while the customer manages the OS and applications.</p>
+</section>
+
+<section class="deep-section">
+<h3>9. Cloud deployment types — public, private and hybrid</h3>
+<table class="deep-table"><thead><tr><th>Type</th><th>Meaning</th><th>Course example</th></tr></thead><tbody>
+<tr><td><b>Public cloud</b></td><td>Services delivered over the internet by a third-party provider.</td><td>AWS EC2 or S3.</td></tr>
+<tr><td><b>Private cloud</b></td><td>Services managed and provided within the organisation's LAN.</td><td>HP Data Centers.</td></tr>
+<tr><td><b>Hybrid cloud</b></td><td>Combines services from public and private clouds.</td><td>ERP application in private cloud; Sales and Email in public cloud.</td></tr>
+</tbody></table>
+<svg class="deep-diagram" viewBox="0 0 760 180" role="img" aria-label="Public, private and hybrid cloud deployment types">
+<rect class="d-box" x="15" y="20" width="222" height="125" rx="11"/><text x="126" y="49" text-anchor="middle" class="d-bold">PUBLIC</text><text x="126" y="78" text-anchor="middle">Third-party provider</text><text x="126" y="101" text-anchor="middle">Internet delivery</text><text x="126" y="124" text-anchor="middle">e.g. AWS</text><rect class="d-box" x="269" y="20" width="222" height="125" rx="11"/><text x="380" y="49" text-anchor="middle" class="d-bold">PRIVATE</text><text x="380" y="78" text-anchor="middle">Organisation managed</text><text x="380" y="101" text-anchor="middle">Within organisation LAN</text><text x="380" y="124" text-anchor="middle">e.g. HP data centres</text><rect class="d-box" x="523" y="20" width="222" height="125" rx="11"/><text x="634" y="49" text-anchor="middle" class="d-bold">HYBRID</text><text x="634" y="78" text-anchor="middle">Combines both</text><text x="634" y="101" text-anchor="middle">Private ERP</text><text x="634" y="124" text-anchor="middle">Public Sales + Email</text>
+</svg>
+</section>
+
+<section class="deep-section">
+<h3>10. Must-memorise Topic 13 checklist</h3>
+<div class="deep-memory-grid"><div><b>Virtualization</b><span>Multiple VMs / guest OSs on one physical host.</span></div><div><b>Hypervisor</b><span>Manages VMs and hardware access.</span></div><div><b>VM resources</b><span>RAM comparable to physical computer; VM files and snapshots use storage.</span></div><div><b>Networking</b><span>Internal = VM-to-VM; Bridged = same LAN as host; no networking = disconnected.</span></div><div><b>Type 1</b><span>Bare-metal; directly on hardware; VMware ESXi.</span></div><div><b>Type 2</b><span>Runs on host OS; Workstation / VirtualBox examples.</span></div><div><b>Service models</b><span>IaaS = infrastructure; PaaS = platform; SaaS = software.</span></div><div><b>Deployment</b><span>Public = provider/internet; Private = organisation LAN; Hybrid = both.</span></div></div>
+</section>
+
+<section class="deep-section">
+<h3>11. Knowledge checks</h3>
+<details class="deep-check"><summary>Check 1 · What is the physical computer that runs VMs called?</summary><p><b>Answer: Host.</b> The guest OS runs inside a VM.</p></details>
+<details class="deep-check"><summary>Check 2 · Which CPU features support hardware virtualization?</summary><p><b>Answer: Intel VT-x and AMD-V.</b></p></details>
+<details class="deep-check"><summary>Check 3 · Which network type lets VMs communicate without internet access?</summary><p><b>Answer: Internal networking.</b></p></details>
+<details class="deep-check"><summary>Check 4 · What is the difference between Type 1 and Type 2 hypervisors?</summary><p><b>Answer:</b> Type 1 runs directly on hardware; Type 2 runs on top of a host OS.</p></details>
+<details class="deep-check"><summary>Check 5 · Which service model provides a ready-to-use application such as Gmail?</summary><p><b>Answer: SaaS.</b></p></details>
+<details class="deep-check"><summary>Check 6 · Which cloud type combines public and private cloud resources?</summary><p><b>Answer: Hybrid cloud.</b></p></details>
+</section>
+
+<section class="deep-end"><h3>Final revision checklist</h3><p>Define virtualization, VM, host, guest, hypervisor, snapshot and virtual switch; outline client-side VM creation; explain VM RAM/storage; compare internal and bridged networking; identify Type 1 and Type 2 examples; explain IaaS, PaaS and SaaS; and distinguish public, private and hybrid cloud.</p></section>
+<section class="deep-section"><h3>Your Topic 13 final exam result</h3><div class="deep-answer">27 / 30 · 90%</div><p>Lesson checks: <b>6 / 6 · 100%</b>.</p><p><b>Review the three missed exam concepts:</b> Q9 — RAM required by each VM is comparable to a physical computer; Q19 — Type 1 runs directly on physical hardware; Q24 — a snapshot saves the VM's state so it can be restored later.</p></section>
+</div>
+</div>
 </section>
 <script>
 document.querySelectorAll('.guide-tab').forEach(btn=>btn.addEventListener('click',()=>{
