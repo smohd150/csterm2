@@ -44,6 +44,46 @@ body{background:radial-gradient(circle at 90% 0,#e8f0fb 0,transparent 29%),var(-
 .guide-wrap{margin-top:28px}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.guide-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 20px #29375a08}.guide-card h3{margin:0 0 8px;font-size:17px}.guide-card p,.guide-card li{color:var(--muted);font-size:13px;line-height:1.6}.guide-card ul{padding-left:19px;margin:9px 0}.guide-card .formula{background:#f5f6ff;border:1px solid #e6e9ff;border-radius:11px;padding:11px 13px;margin:10px 0;color:#3446a5;font-weight:750;font-size:14px;overflow-wrap:anywhere}.guide-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 14px}.guide-tab{border:1px solid var(--line);background:white;color:#58647c;padding:9px 13px;border-radius:10px;font-size:12px;font-weight:750}.guide-tab.active{background:#edf0ff;border-color:#cbd2ff;color:#4355cb}.guide-panel{display:none}.guide-panel.active{display:block}.mini-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}.mini-table th,.mini-table td{padding:8px;border-bottom:1px solid var(--line);text-align:left}.mini-table th{color:#5368e8;background:#f7f8ff}.callout{border-left:3px solid var(--blue);padding:9px 12px;background:#f8f9ff;border-radius:0 10px 10px 0;color:#56627b;font-size:12px;line-height:1.55;margin-top:10px}
 
 /* Full visual Logic Gates chapter */
+
+/* Extended visual lesson-reading system */
+.deep-reading{display:grid;gap:16px;margin-top:16px}
+.deep-section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(17px,3vw,24px);box-shadow:0 5px 20px #29375a08}
+.deep-section h3{font-size:19px;letter-spacing:-.3px;margin:0 0 10px;color:#183b68}
+.deep-section h4{margin:17px 0 8px;font-size:15px;color:#244c7d}
+.deep-section p,.deep-section li{font-size:14px;line-height:1.75;color:#53627a}
+.deep-section p{margin:8px 0}.deep-section ul,.deep-section ol{padding-left:21px;margin:8px 0}
+.deep-lead{font-size:15px!important;line-height:1.8!important;color:#34445e!important}
+.deep-callout{border-left:4px solid #275dad;background:#eef5ff;border-radius:0 12px 12px 0;padding:12px 15px;margin:13px 0;color:#294b75;font-size:13px;line-height:1.7}
+.deep-callout.warn{border-left-color:#d18a25;background:#fff8e8;color:#76501b}
+.deep-formula{display:inline-block;background:#f0f5fc;border:1px solid #d9e5f3;color:#1d4b7e;border-radius:10px;padding:10px 14px;font-size:16px;font-weight:850;margin:5px 5px 5px 0}
+.deep-answer{display:inline-block;background:#eaf7ef;border:1px solid #cbe8d6;color:#145c3b;border-radius:10px;padding:10px 14px;font-size:16px;font-weight:850;margin:7px 0}
+.deep-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0;min-width:460px}
+.deep-table th,.deep-table td{border:1px solid #e1e8f1;padding:10px 11px;text-align:left;vertical-align:top}
+.deep-table th{background:#edf4fc;color:#214f81;font-weight:850}
+.deep-table tbody tr:nth-child(even){background:#f8fafd}
+.deep-steps{counter-reset:dstep;display:grid;gap:10px;margin:13px 0}
+.deep-step{position:relative;padding:12px 13px 12px 48px;border:1px solid #e1e8f1;border-radius:12px;background:#fafcff;color:#53627a;font-size:13px;line-height:1.7}
+.deep-step:before{counter-increment:dstep;content:counter(dstep);position:absolute;left:13px;top:12px;width:24px;height:24px;border-radius:8px;background:#275dad;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:900}
+.deep-diagram{display:block;width:100%;height:auto;background:#f6f9fd;border:1px solid #e0e8f2;border-radius:14px;padding:10px;margin:14px 0}
+.deep-diagram text{font-family:Arial,sans-serif;fill:#244a75;font-size:13px}
+.deep-diagram .d-box{stroke:#9db7d4;stroke-width:1.5;fill:#e8f1fb}
+.deep-diagram .d-box.pale{fill:#fff}
+.deep-diagram .d-big{font-size:24px;font-weight:800;fill:#1b477e}
+.deep-diagram .d-bold{font-weight:800}
+.deep-diagram .d-line{stroke:#315f8e;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.deep-mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:13px 0}
+.deep-mini-grid>div,.deep-memory-grid>div{border:1px solid #e0e8f1;border-radius:12px;background:#fbfdff;padding:12px}
+.deep-mini-grid b,.deep-memory-grid b{display:block;color:#244c7d;font-size:13px;margin-bottom:5px}
+.deep-mini-grid span,.deep-memory-grid span{font-size:12px;line-height:1.6;color:#66738d}
+.deep-memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:13px 0}
+.deep-check{border:1px solid #dfe7f1;border-radius:13px;margin:10px 0;background:#fbfdff;padding:12px 14px}
+.deep-check summary{cursor:pointer;font-weight:800;color:#244c7d;font-size:13px}
+.deep-check p{margin-bottom:0}
+.deep-end{background:linear-gradient(120deg,#eaf2fc,#f4efff);border:1px solid #dce5f2;border-radius:16px;padding:17px;margin-top:16px}
+.deep-end h3{margin:0 0 7px;color:#183b68}.deep-end p{margin:0;color:#4d6078;font-size:13px;line-height:1.7}
+.deep-table-wrap{overflow-x:auto}
+@media(max-width:700px){.deep-section{padding:16px}.deep-mini-grid,.deep-memory-grid{grid-template-columns:1fr}.deep-table{font-size:12px}.deep-diagram{padding:5px}}
+
 .logic-reading{display:grid;gap:16px;margin-top:16px}
 .logic-section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(17px,3vw,24px);box-shadow:0 5px 20px #29375a08}
 .logic-section h3{font-size:19px;letter-spacing:-.3px;margin:0 0 9px;color:#183b68}
@@ -279,20 +319,184 @@ body{background:radial-gradient(circle at 90% 0,#e8f0fb 0,transparent 29%),var(-
 <section class="logic-end"><h3>Final revision checklist</h3><p>Before the exam, make sure you can define a logic gate; identify all seven gate symbols; explain the inversion bubble; reproduce the complete two-input truth table; translate symbols into Boolean expressions; calculate a circuit one gate at a time; calculate 2ⁿ rows; and explain AND/OR, NAND/NOR and XOR/XNOR without mixing them up.</p></section>
 </div>
 </div>
-<div class="guide-panel" id="g2">
-    <div class="guide-grid">
-      <article class="guide-card"><h3>1. Storage basics</h3><div class="formula">1 bit = 0 or 1<br>1 byte = 8 bits<br>1 byte = 2⁸ = 256 patterns</div><ul><li>Unsigned byte: 0 to 255.</li><li>Signed 8-bit integer (two's complement): −128 to +127.</li><li>A word is a group of bytes; its size depends on the computer.</li><li>A memory address identifies a storage location.</li></ul></article>
-      <article class="guide-card"><h3>2. Number systems & symbols</h3><table class="mini-table"><tr><th>System</th><th>Base</th><th>Allowed symbols</th></tr><tr><td>Binary</td><td>2</td><td>0, 1</td></tr><tr><td>Decimal</td><td>10</td><td>0–9</td></tr><tr><td>Octal</td><td>8</td><td>0–7</td></tr><tr><td>Hexadecimal</td><td>16</td><td>0–9, A–F</td></tr></table><div class="formula">Hex: A=10 · B=11 · C=12 · D=13 · E=14 · F=15</div><p>The small subscript tells you the base: 101₂ is binary; 101₁₀ is decimal.</p></article>
-      <article class="guide-card"><h3>3. Place values</h3><p>Each position is a power of the base. Read from the right, starting at power 0.</p><div class="formula">Binary: 1, 2, 4, 8, 16, 32, 64, 128<br>Octal: 1, 8, 64, 512<br>Hex: 1, 16, 256, 4096</div><p><b>Example:</b> 1011₂ = 8 + 0 + 2 + 1 = 11₁₀.</p></article>
-      <article class="guide-card"><h3>4. Conversion rules</h3><ul><li>Decimal → binary: divide by 2; read remainders bottom-to-top.</li><li>Decimal → octal: divide by 8; read bottom-to-top.</li><li>Decimal → hexadecimal: divide by 16; read bottom-to-top.</li><li>Binary → hex: group bits in 4s from the right.</li><li>Binary → octal: group bits in 3s from the right.</li><li>Add zeros on the left to complete a group if needed.</li></ul><div class="formula">13₁₀ = 1101₂<br>20₁₀ = 24₈<br>26₁₀ = 1A₁₆</div></article>
-      <article class="guide-card"><h3>5. ASCII — must know</h3><ul><li>ASCII = American Standard Code for Information Interchange.</li><li>Standard ASCII uses 7 bits, so it represents 2⁷ = 128 characters.</li><li>It represents letters, digits and symbols.</li><li>The 8th bit may be used for parity; extended ASCII uses values 128–255.</li></ul><div class="formula">A = 65₁₀ = 01000001₂<br>B = 66₁₀<br>D = 68₁₀ = 44₁₆ = 01000100₂</div><p>Example code sequence: 66 97 104 114 97 105 110 spells “Bahrain”.</p></article>
-      <article class="guide-card"><h3>6. Unicode — must know</h3><ul><li>Unicode is designed to represent text from many languages and writing systems.</li><li>Your lesson slide describes a 16-bit representation: 2¹⁶ = 65,536 possible code values.</li><li>Unicode is compatible with ASCII for the standard ASCII characters.</li></ul><div class="callout">Exam note: Unicode has evolved and can use different encodings (such as UTF-8 and UTF-16). For questions based on your slide, remember the slide's stated 16-bit / 65,536 figure.</div></article>
-      <article class="guide-card"><h3>7. Unsigned vs signed integers</h3><table class="mini-table"><tr><th>Bits</th><th>Unsigned range</th><th>Signed range</th></tr><tr><td>4</td><td>0 to 15</td><td>−8 to +7</td></tr><tr><td>8</td><td>0 to 255</td><td>−128 to +127</td></tr></table><p>Unsigned numbers are zero or positive. Signed numbers can be negative, zero or positive.</p><div class="formula">Unsigned n-bit max = 2ⁿ − 1</div></article>
-      <article class="guide-card"><h3>8. Quick exam checklist</h3><ul><li>Know the base and allowed digits for binary, decimal, octal and hex.</li><li>Know A–F values in hexadecimal.</li><li>Remember the correct divisor: 2, 8 or 16.</li><li>Remember to read division remainders bottom-to-top.</li><li>Remember 4-bit groups for hex and 3-bit groups for octal.</li><li>Know ASCII 7-bit / 128 characters and the ASCII acronym.</li><li>Know your slide's Unicode 16-bit / 65,536 figure.</li><li>Know unsigned and signed 8-bit ranges.</li></ul></article>
-    </div>
-  </div>
 
-  <div class="guide-panel" id="g3">
+<div class="guide-panel" id="g2">
+<div class="deep-reading">
+<section class="deep-section">
+<h3>Lesson 2 · Data Representation & Computer Arithmetic — complete reading guide</h3>
+<p class="deep-lead">This lesson explains how computers store information using bits, how number systems work, how to convert between binary, decimal, octal and hexadecimal, and how characters and whole numbers are represented. Learn the rules first, then follow the worked examples slowly.</p>
+<div class="deep-callout"><b>What you should be able to do:</b> explain bits and bytes; calculate the number of patterns held by n bits; convert numbers between bases; group binary digits into octal and hexadecimal; explain ASCII and Unicode; and identify signed and unsigned integer ranges.</div>
+<div class="deep-mini-grid">
+<div class="deep-mini"><b>MEMORISE</b><span>1 byte = 8 bits. n bits can make 2ⁿ patterns.</span></div>
+<div class="deep-mini"><b>CONVERT</b><span>Use place values, repeated division, and groups of 3 or 4 bits.</span></div>
+<div class="deep-mini"><b>REPRESENT</b><span>Characters use codes; integers use binary patterns.</span></div>
+</div>
+</section>
+
+<section class="deep-section">
+<h3>1. Bits, bytes, words and memory addresses</h3>
+<p>A computer stores and processes information using binary. The smallest unit is a <b>bit</b> (binary digit). One bit can hold only one of two values: 0 or 1.</p>
+<div class="deep-formula">1 bit = 0 or 1</div>
+<p>A <b>byte</b> is a group of eight bits. Each bit can be 0 or 1, so one byte can make 2⁸ different patterns.</p>
+<div class="deep-formula">1 byte = 8 bits</div><div class="deep-formula">2⁸ = 256 possible patterns</div>
+<svg class="deep-diagram" viewBox="0 0 760 150" role="img" aria-label="A byte shown as eight binary bit cells">
+<text x="18" y="26">ONE BYTE</text>
+<rect class="d-box" x="22" y="45" width="72" height="56" rx="9"/><text x="58" y="80" text-anchor="middle" class="d-big">1</text><text x="58" y="122" text-anchor="middle">7</text><rect class="d-box" x="113" y="45" width="72" height="56" rx="9"/><text x="149" y="80" text-anchor="middle" class="d-big">0</text><text x="149" y="122" text-anchor="middle">6</text><rect class="d-box" x="204" y="45" width="72" height="56" rx="9"/><text x="240" y="80" text-anchor="middle" class="d-big">1</text><text x="240" y="122" text-anchor="middle">5</text><rect class="d-box" x="295" y="45" width="72" height="56" rx="9"/><text x="331" y="80" text-anchor="middle" class="d-big">0</text><text x="331" y="122" text-anchor="middle">4</text><rect class="d-box" x="386" y="45" width="72" height="56" rx="9"/><text x="422" y="80" text-anchor="middle" class="d-big">0</text><text x="422" y="122" text-anchor="middle">3</text><rect class="d-box" x="477" y="45" width="72" height="56" rx="9"/><text x="513" y="80" text-anchor="middle" class="d-big">1</text><text x="513" y="122" text-anchor="middle">2</text><rect class="d-box" x="568" y="45" width="72" height="56" rx="9"/><text x="604" y="80" text-anchor="middle" class="d-big">1</text><text x="604" y="122" text-anchor="middle">1</text><rect class="d-box" x="659" y="45" width="72" height="56" rx="9"/><text x="695" y="80" text-anchor="middle" class="d-big">0</text><text x="695" y="122" text-anchor="middle">0</text>
+<text x="22" y="143">8 bits · each cell holds one 0 or 1</text>
+</svg>
+<p>A <b>word</b> is a fixed-size group of bits that a processor handles as one unit. Its size depends on the computer architecture. A <b>memory address</b> identifies a location where data is stored, much like a house address identifies a particular house.</p>
+<h4>How many patterns can n bits represent?</h4>
+<div class="deep-formula">Number of patterns = 2ⁿ</div>
+<table class="deep-table"><thead><tr><th>Number of bits</th><th>Calculation</th><th>Possible patterns</th></tr></thead><tbody>
+<tr><td>1</td><td>2¹</td><td>2</td></tr><tr><td>2</td><td>2²</td><td>4</td></tr><tr><td>4</td><td>2⁴</td><td>16</td></tr><tr><td>8</td><td>2⁸</td><td>256</td></tr><tr><td>16</td><td>2¹⁶</td><td>65,536</td></tr>
+</tbody></table>
+<div class="deep-callout warn"><b>Do not confuse patterns and values.</b> Eight bits produce 256 patterns. An unsigned byte represents values from 0 to 255 — it does not go up to 256 because counting starts at zero.</div>
+</section>
+
+<section class="deep-section">
+<h3>2. The four number systems</h3>
+<p>A <b>number system's base</b> tells you how many different symbols it uses. The allowed digits depend on the base.</p>
+<table class="deep-table"><thead><tr><th>Number system</th><th>Base</th><th>Allowed digits</th><th>Where you may see it</th></tr></thead><tbody>
+<tr><td><b>Binary</b></td><td>2</td><td>0, 1</td><td>Computer data and logic</td></tr>
+<tr><td><b>Decimal</b></td><td>10</td><td>0–9</td><td>Everyday counting</td></tr>
+<tr><td><b>Octal</b></td><td>8</td><td>0–7</td><td>Compact way to write binary groups</td></tr>
+<tr><td><b>Hexadecimal</b></td><td>16</td><td>0–9, A–F</td><td>Memory addresses, codes and compact binary notation</td></tr>
+</tbody></table>
+<p>A small subscript tells you the base. For example, 101₂ is binary, while 101₁₀ is decimal. Without a subscript, a number is normally assumed to be decimal in everyday writing.</p>
+<h4>Hexadecimal letters to memorise</h4>
+<table class="deep-table"><thead><tr><th>Hex digit</th><th>Decimal value</th><th>Hex digit</th><th>Decimal value</th></tr></thead><tbody>
+<tr><td>A</td><td>10</td><td>D</td><td>13</td></tr><tr><td>B</td><td>11</td><td>E</td><td>14</td></tr><tr><td>C</td><td>12</td><td>F</td><td>15</td></tr>
+</tbody></table>
+<div class="deep-callout"><b>Memorise:</b> hexadecimal continues after 9 using A=10, B=11, C=12, D=13, E=14 and F=15.</div>
+</section>
+
+<section class="deep-section">
+<h3>3. Place values — understand the pattern</h3>
+<p>Each position in a number represents a power of the base. Read positions from right to left, beginning with base⁰.</p>
+<svg class="deep-diagram" viewBox="0 0 760 200" role="img" aria-label="Binary place values 128 64 32 16 8 4 2 1 aligned with bits 1 0 1 1 0 1 0 1">
+<text x="20" y="24">BINARY PLACE VALUES</text>
+<rect class="d-box" x="18" y="39" width="74" height="45" rx="7"/><text x="55" y="67" text-anchor="middle" class="d-bold">128</text><rect class="d-box" x="109" y="39" width="74" height="45" rx="7"/><text x="146" y="67" text-anchor="middle" class="d-bold">64</text><rect class="d-box" x="200" y="39" width="74" height="45" rx="7"/><text x="237" y="67" text-anchor="middle" class="d-bold">32</text><rect class="d-box" x="291" y="39" width="74" height="45" rx="7"/><text x="328" y="67" text-anchor="middle" class="d-bold">16</text><rect class="d-box" x="382" y="39" width="74" height="45" rx="7"/><text x="419" y="67" text-anchor="middle" class="d-bold">8</text><rect class="d-box" x="473" y="39" width="74" height="45" rx="7"/><text x="510" y="67" text-anchor="middle" class="d-bold">4</text><rect class="d-box" x="564" y="39" width="74" height="45" rx="7"/><text x="601" y="67" text-anchor="middle" class="d-bold">2</text><rect class="d-box" x="655" y="39" width="74" height="45" rx="7"/><text x="692" y="67" text-anchor="middle" class="d-bold">1</text>
+<rect class="d-box pale" x="18" y="95" width="74" height="42" rx="7"/><text x="55" y="123" text-anchor="middle" class="d-big">1</text><rect class="d-box pale" x="109" y="95" width="74" height="42" rx="7"/><text x="146" y="123" text-anchor="middle" class="d-big">0</text><rect class="d-box pale" x="200" y="95" width="74" height="42" rx="7"/><text x="237" y="123" text-anchor="middle" class="d-big">1</text><rect class="d-box pale" x="291" y="95" width="74" height="42" rx="7"/><text x="328" y="123" text-anchor="middle" class="d-big">1</text><rect class="d-box pale" x="382" y="95" width="74" height="42" rx="7"/><text x="419" y="123" text-anchor="middle" class="d-big">0</text><rect class="d-box pale" x="473" y="95" width="74" height="42" rx="7"/><text x="510" y="123" text-anchor="middle" class="d-big">1</text><rect class="d-box pale" x="564" y="95" width="74" height="42" rx="7"/><text x="601" y="123" text-anchor="middle" class="d-big">0</text><rect class="d-box pale" x="655" y="95" width="74" height="42" rx="7"/><text x="692" y="123" text-anchor="middle" class="d-big">1</text>
+<text x="18" y="163">Example: 10110101₂</text><text x="18" y="185">= 128 + 32 + 16 + 4 + 1 = 181₁₀</text>
+</svg>
+<p>For binary, the place values double each time you move left: 1, 2, 4, 8, 16, 32, 64, 128. For octal they multiply by 8: 1, 8, 64, 512. For hexadecimal they multiply by 16: 1, 16, 256, 4096.</p>
+<h4>Worked example: convert 1011₂ to decimal</h4>
+<div class="deep-steps">
+<div class="deep-step"><b>Write the place values:</b> from right to left, 1, 2, 4, 8.</div>
+<div class="deep-step"><b>Multiply each bit by its place value:</b> 1×8, 0×4, 1×2, 1×1.</div>
+<div class="deep-step"><b>Add the results:</b> 8 + 0 + 2 + 1 = 11.</div>
+</div>
+<div class="deep-answer">1011₂ = 11₁₀</div>
+</section>
+
+<section class="deep-section">
+<h3>4. Converting decimal to another base — repeated division</h3>
+<p>To convert a decimal whole number into binary, octal or hexadecimal, divide repeatedly by the target base. Record each remainder. When the quotient reaches zero, read the remainders from <b>bottom to top</b>.</p>
+<table class="deep-table"><thead><tr><th>Target base</th><th>Divide by</th><th>Read remainders</th></tr></thead><tbody><tr><td>Binary</td><td>2</td><td>Bottom to top</td></tr><tr><td>Octal</td><td>8</td><td>Bottom to top</td></tr><tr><td>Hexadecimal</td><td>16</td><td>Bottom to top; change 10–15 into A–F</td></tr></tbody></table>
+<h4>Example A: convert 13₁₀ to binary</h4>
+<table class="deep-table"><thead><tr><th>Division</th><th>Quotient</th><th>Remainder</th></tr></thead><tbody><tr><td>13 ÷ 2</td><td>6</td><td>1</td></tr><tr><td>6 ÷ 2</td><td>3</td><td>0</td></tr><tr><td>3 ÷ 2</td><td>1</td><td>1</td></tr><tr><td>1 ÷ 2</td><td>0</td><td>1</td></tr></tbody></table>
+<p>Read the remainder column from bottom to top: 1, 1, 0, 1.</p><div class="deep-answer">13₁₀ = 1101₂</div>
+<h4>Example B: convert 20₁₀ to octal</h4>
+<table class="deep-table"><thead><tr><th>Division</th><th>Quotient</th><th>Remainder</th></tr></thead><tbody><tr><td>20 ÷ 8</td><td>2</td><td>4</td></tr><tr><td>2 ÷ 8</td><td>0</td><td>2</td></tr></tbody></table>
+<p>Read bottom to top: 2 then 4.</p><div class="deep-answer">20₁₀ = 24₈</div>
+<h4>Example C: convert 26₁₀ to hexadecimal</h4>
+<table class="deep-table"><thead><tr><th>Division</th><th>Quotient</th><th>Remainder</th></tr></thead><tbody><tr><td>26 ÷ 16</td><td>1</td><td>10 (A)</td></tr><tr><td>1 ÷ 16</td><td>0</td><td>1</td></tr></tbody></table>
+<p>Read bottom to top: 1 then A.</p><div class="deep-answer">26₁₀ = 1A₁₆</div>
+<div class="deep-callout warn"><b>Exam trap:</b> do not read the remainders from top to bottom. Always reverse the order — bottom to top.</div>
+</section>
+
+<section class="deep-section">
+<h3>5. Converting binary to octal and hexadecimal — grouping</h3>
+<p>This method is faster than repeated division. Start grouping from the <b>right-hand side</b> of the binary number.</p>
+<div class="deep-mini-grid"><div class="deep-mini"><b>Octal</b><span>Make groups of 3 bits because 2³ = 8.</span></div><div class="deep-mini"><b>Hexadecimal</b><span>Make groups of 4 bits because 2⁴ = 16.</span></div><div class="deep-mini"><b>Short left group</b><span>Add zeroes on the left only to complete the group.</span></div></div>
+<svg class="deep-diagram" viewBox="0 0 760 170" role="img" aria-label="Binary grouping example into 4 bit hexadecimal groups and 3 bit octal groups">
+<text x="20" y="23">HEX: GROUP FOUR BITS FROM THE RIGHT</text>
+<rect class="d-box" x="150" y="35" width="170" height="48" rx="8"/><text x="235" y="66" text-anchor="middle" class="d-big">1010</text><rect class="d-box" x="360" y="35" width="170" height="48" rx="8"/><text x="445" y="66" text-anchor="middle" class="d-big">1101</text>
+<text x="20" y="108">1010₂ = A₁₆</text><text x="380" y="108">1101₂ = D₁₆</text>
+<text x="20" y="148" class="d-bold">10101101₂ = AD₁₆</text>
+</svg>
+<h4>Worked example A: 110101₂ to octal</h4>
+<p>Group three bits from the right: 110 | 101. Convert each group: 110₂ = 6 and 101₂ = 5.</p><div class="deep-answer">110101₂ = 65₈</div>
+<h4>Worked example B: 10101101₂ to hexadecimal</h4>
+<p>Group four bits from the right: 1010 | 1101. Convert each group: 1010₂ = A and 1101₂ = D.</p><div class="deep-answer">10101101₂ = AD₁₆</div>
+<h4>Worked example C: a short group on the left</h4>
+<p>Convert 10101₂ to hexadecimal. Group from the right: 1 | 0101. Add leading zeroes to the short group: 0001 | 0101. That is 1 and 5.</p><div class="deep-answer">10101₂ = 15₁₆</div>
+<div class="deep-callout">Remember: grouping is always from the right. For octal use groups of 3; for hexadecimal use groups of 4. Add padding zeroes only to the left.</div>
+</section>
+
+<section class="deep-section">
+<h3>6. Character representation — ASCII</h3>
+<p>Computers store text as numbers. A character such as a letter, digit or punctuation mark is assigned a numeric code. <b>ASCII</b> stands for <b>American Standard Code for Information Interchange</b>.</p>
+<ul><li>Standard ASCII uses 7 bits.</li><li>Seven bits provide 2⁷ = 128 possible codes (decimal 0 to 127).</li><li>The codes represent letters, digits, punctuation and control characters.</li><li>Your lesson also discusses the eighth bit, which may be used for parity, and extended character sets in the 128–255 range.</li></ul>
+<div class="deep-formula">Standard ASCII: 7 bits → 128 codes</div>
+<svg class="deep-diagram" viewBox="0 0 760 148" role="img" aria-label="ASCII example showing uppercase A decimal 65 and binary 01000001">
+<text x="22" y="28">CHARACTER</text><rect class="d-box" x="22" y="42" width="115" height="75" rx="11"/><text x="79" y="91" class="d-big" text-anchor="middle">A</text>
+<path class="d-line" d="M150 80H205"/><path class="d-line" d="M197 72L205 80L197 88"/>
+<rect class="d-box pale" x="222" y="42" width="170" height="75" rx="11"/><text x="307" y="74" text-anchor="middle">Decimal code</text><text x="307" y="99" class="d-big" text-anchor="middle">65</text>
+<path class="d-line" d="M405 80H460"/><path class="d-line" d="M452 72L460 80L452 88"/>
+<rect class="d-box" x="477" y="42" width="260" height="75" rx="11"/><text x="607" y="74" text-anchor="middle">8-bit binary form</text><text x="607" y="100" class="d-big" text-anchor="middle">01000001</text>
+</svg>
+<h4>Useful ASCII examples</h4>
+<table class="deep-table"><thead><tr><th>Character</th><th>Decimal code</th><th>Binary (8-bit display)</th><th>Hex</th></tr></thead><tbody>
+<tr><td>A</td><td>65</td><td>01000001</td><td>41</td></tr><tr><td>B</td><td>66</td><td>01000010</td><td>42</td></tr><tr><td>D</td><td>68</td><td>01000100</td><td>44</td></tr><tr><td>a</td><td>97</td><td>01100001</td><td>61</td></tr>
+</tbody></table>
+<h4>Decode a word: Bahrain</h4>
+<p>The decimal ASCII sequence 66, 97, 104, 114, 97, 105, 110 maps to B, a, h, r, a, i, n.</p><div class="deep-answer">66 · 97 · 104 · 114 · 97 · 105 · 110 = “Bahrain”</div>
+</section>
+
+<section class="deep-section">
+<h3>7. Unicode — representing many languages</h3>
+<p>ASCII was designed around a limited character set. Unicode provides a much broader character system for letters and symbols from many languages and writing systems.</p>
+<ul><li>Unicode assigns code points to characters and symbols.</li><li>The course slide introduces a 16-bit representation and calculates 2¹⁶ = 65,536 possible values.</li><li>Standard ASCII characters are included in Unicode with the same code values.</li></ul>
+<div class="deep-formula">Course slide figure: 16 bits → 2¹⁶ = 65,536 values</div>
+<div class="deep-callout warn"><b>Modern accuracy note:</b> Unicode is not limited to 16 bits. It defines code points and can be encoded using formats such as UTF-8 and UTF-16. For a question that asks what your slide teaches, remember its simplified 16-bit / 65,536 figure; for modern computing, understand that Unicode is larger and has multiple encodings.</div>
+<table class="deep-table"><thead><tr><th>ASCII</th><th>Unicode</th></tr></thead><tbody><tr><td>Standard ASCII uses 7 bits and has 128 codes.</td><td>Unicode supports characters from many languages and writing systems.</td></tr><tr><td>Designed for a limited set of characters.</td><td>Designed for broad international text representation.</td></tr><tr><td>Standard ASCII values are compatible with matching Unicode code points.</td><td>Unicode is encoded with formats such as UTF-8 and UTF-16.</td></tr></tbody></table>
+</section>
+
+<section class="deep-section">
+<h3>8. Unsigned and signed integers</h3>
+<p>An integer can be stored as <b>unsigned</b> or <b>signed</b>.</p>
+<ul><li><b>Unsigned:</b> represents zero and positive values. No bit is reserved for a negative sign.</li><li><b>Signed:</b> represents negative and positive values, as well as zero. The course uses two’s complement.</li></ul>
+<h4>Memorise these ranges</h4>
+<table class="deep-table"><thead><tr><th>Number of bits</th><th>Unsigned range</th><th>Signed two’s-complement range</th></tr></thead><tbody>
+<tr><td>4 bits</td><td>0 to 15</td><td>−8 to +7</td></tr><tr><td>8 bits</td><td>0 to 255</td><td>−128 to +127</td></tr><tr><td>16 bits</td><td>0 to 65,535</td><td>−32,768 to +32,767</td></tr>
+</tbody></table>
+<div class="deep-formula">Unsigned n-bit maximum = 2ⁿ − 1</div>
+<div class="deep-formula">Signed n-bit range = −2ⁿ⁻¹ to (2ⁿ⁻¹ − 1)</div>
+<p><b>Why is the signed range different?</b> In two’s complement, the top bit contributes the negative weight. For 8 bits the lowest value is −128 and the highest is +127.</p>
+<div class="deep-callout">For the exam, remember: unsigned 8-bit = 0–255; signed 8-bit two’s complement = −128 to +127.</div>
+</section>
+
+<section class="deep-section">
+<h3>9. The rules to memorise before the exam</h3>
+<div class="deep-memory-grid">
+<div><b>Storage</b><span>1 byte = 8 bits. n bits = 2ⁿ patterns.</span></div>
+<div><b>Unsigned</b><span>Minimum 0. Maximum 2ⁿ − 1.</span></div>
+<div><b>Signed (two's complement)</b><span>−2ⁿ⁻¹ to 2ⁿ⁻¹ − 1.</span></div>
+<div><b>Base divisors</b><span>Binary ÷2; octal ÷8; hexadecimal ÷16.</span></div>
+<div><b>Remainder order</b><span>Repeated-division remainders are read bottom to top.</span></div>
+<div><b>Grouping</b><span>Octal = 3 bits; hexadecimal = 4 bits; group from right.</span></div>
+<div><b>ASCII</b><span>7 bits = 128 standard codes.</span></div>
+<div><b>Hex letters</b><span>A=10, B=11, C=12, D=13, E=14, F=15.</span></div>
+</div>
+</section>
+
+<section class="deep-section">
+<h3>10. Check your understanding — open after you try</h3>
+<details class="deep-check"><summary>Check 1 · How many different patterns can 4 bits make?</summary><p><b>Answer: 16.</b> Calculate 2⁴ = 16.</p></details>
+<details class="deep-check"><summary>Check 2 · What is 1101₂ in decimal?</summary><p><b>Answer: 13.</b> Place values are 8, 4, 2, 1. Add 8 + 4 + 0 + 1.</p></details>
+<details class="deep-check"><summary>Check 3 · When converting decimal to binary by division, what divisor do you use?</summary><p><b>Answer: 2.</b> Divide by the target base and read remainders bottom to top.</p></details>
+<details class="deep-check"><summary>Check 4 · How many bits are grouped for one octal digit?</summary><p><b>Answer: 3 bits.</b> Because 2³ = 8.</p></details>
+<details class="deep-check"><summary>Check 5 · How many bits are grouped for one hexadecimal digit?</summary><p><b>Answer: 4 bits.</b> Because 2⁴ = 16.</p></details>
+<details class="deep-check"><summary>Check 6 · What is the unsigned range of an 8-bit number?</summary><p><b>Answer: 0 to 255.</b> There are 256 patterns, numbered from 0 to 255.</p></details>
+<details class="deep-check"><summary>Check 7 · What is the signed 8-bit two’s-complement range?</summary><p><b>Answer: −128 to +127.</b></p></details>
+<details class="deep-check"><summary>Check 8 · How many standard ASCII codes are there?</summary><p><b>Answer: 128.</b> Standard ASCII uses 7 bits, so 2⁷ = 128.</p></details>
+</section>
+
+<section class="deep-end"><h3>Final revision checklist</h3><p>Before moving on, make sure you can explain bit, byte, word and address; calculate 2ⁿ; read base subscripts; convert binary using place values; use repeated division and bottom-to-top remainders; group binary into 3-bit octal or 4-bit hexadecimal; recall ASCII 7-bit / 128 and the course Unicode figure; and state signed and unsigned ranges.</p></section>
+</div>
+</div>
+<div class="guide-panel" id="g3">
     <div class="guide-grid">
       <article class="guide-card"><h3>1. Operating system purpose & architecture</h3><p>The OS coordinates the work a computer performs. Its components include memory management, file management, process management, device management, the system call interface, and miscellaneous services such as security and error detection.</p><ul><li><b>Monolithic:</b> components communicate directly; fast and efficient, but error detection is difficult.</li><li><b>Layered:</b> components communicate with the layer above or below; error detection and correction are easier.</li><li><b>Microkernel:</b> keeps the kernel small and modular; failures in components outside the kernel need not affect the rest of the OS.</li></ul></article>
       <article class="guide-card"><h3>2. Application vs. system software</h3><ul><li><b>Application software:</b> performs tasks for the user. Examples include Microsoft Office, Photoshop, games and web browsers.</li><li><b>System software:</b> makes the computer functional and coordinates hardware/software. Examples include file-management tools, compilers and device drivers.</li><li>Applications commonly use high-level languages such as Java, C++ and Python. System software may use low-level assembly language.</li><li>Applications depend on the user to start or stop them; system software is controlled by the system.</li></ul></article>
