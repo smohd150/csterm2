@@ -42,6 +42,47 @@ body{background:radial-gradient(circle at 90% 0,#e8f0fb 0,transparent 29%),var(-
 
 <style>
 .guide-wrap{margin-top:28px}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.guide-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 20px #29375a08}.guide-card h3{margin:0 0 8px;font-size:17px}.guide-card p,.guide-card li{color:var(--muted);font-size:13px;line-height:1.6}.guide-card ul{padding-left:19px;margin:9px 0}.guide-card .formula{background:#f5f6ff;border:1px solid #e6e9ff;border-radius:11px;padding:11px 13px;margin:10px 0;color:#3446a5;font-weight:750;font-size:14px;overflow-wrap:anywhere}.guide-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 14px}.guide-tab{border:1px solid var(--line);background:white;color:#58647c;padding:9px 13px;border-radius:10px;font-size:12px;font-weight:750}.guide-tab.active{background:#edf0ff;border-color:#cbd2ff;color:#4355cb}.guide-panel{display:none}.guide-panel.active{display:block}.mini-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}.mini-table th,.mini-table td{padding:8px;border-bottom:1px solid var(--line);text-align:left}.mini-table th{color:#5368e8;background:#f7f8ff}.callout{border-left:3px solid var(--blue);padding:9px 12px;background:#f8f9ff;border-radius:0 10px 10px 0;color:#56627b;font-size:12px;line-height:1.55;margin-top:10px}
+
+/* Full visual Logic Gates chapter */
+.logic-reading{display:grid;gap:16px;margin-top:16px}
+.logic-section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(17px,3vw,24px);box-shadow:0 5px 20px #29375a08}
+.logic-section h3{font-size:19px;letter-spacing:-.3px;margin:0 0 9px;color:#183b68}
+.logic-section h4{margin:15px 0 7px;font-size:15px;color:#244c7d}
+.logic-section p,.logic-section li{font-size:14px;line-height:1.75;color:#53627a}
+.logic-section p{margin:8px 0}.logic-section ul,.logic-section ol{padding-left:21px;margin:8px 0}
+.logic-lead{font-size:15px!important;color:#34445e!important;line-height:1.8!important}
+.logic-callout{border-left:4px solid #275dad;background:#eef5ff;border-radius:0 12px 12px 0;padding:12px 15px;margin:12px 0;color:#294b75;font-size:13px;line-height:1.7}
+.logic-callout.warn{border-left-color:#d18a25;background:#fff8e8;color:#76501b}
+.logic-formula{display:inline-block;background:#f0f5fc;border:1px solid #d9e5f3;color:#1d4b7e;border-radius:10px;padding:9px 13px;font-size:16px;font-weight:850;margin:5px 4px 5px 0}
+.logic-table-wrap{overflow-x:auto;margin:12px 0}
+.logic-table{width:100%;border-collapse:collapse;min-width:560px;font-size:13px}
+.logic-table th,.logic-table td{border:1px solid #e1e8f1;padding:10px 11px;text-align:center}
+.logic-table th{background:#edf4fc;color:#214f81;font-weight:850}.logic-table td:first-child,.logic-table th:first-child{text-align:left}
+.logic-table tbody tr:nth-child(even){background:#f8fafd}.logic-table .one{color:#08764f;font-weight:900}.logic-table .zero{color:#9b3340;font-weight:900}
+.gate-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:15px 0}
+.gate-card{border:1px solid #dfe7f1;border-radius:15px;padding:14px;background:linear-gradient(180deg,#fff,#f8fbff);min-width:0}
+.gate-card h4{margin:0 0 4px;font-size:16px;color:#193f6a}.gate-card p{font-size:12.5px;line-height:1.6;margin:7px 0 0}
+.gate-symbol{width:100%;height:auto;max-height:118px;display:block;background:#f4f8fd;border-radius:10px;margin:8px 0}
+.gate-symbol text{font-family:Arial,sans-serif;font-size:12px;fill:#29496d}.gate-symbol .wire{stroke:#315f8e;stroke-width:2.2;fill:none;stroke-linecap:round}
+.gate-symbol .shape{stroke:#275dad;stroke-width:2.6;fill:#e7f0fb;stroke-linejoin:round}.gate-symbol .bubble{stroke:#275dad;stroke-width:2.4;fill:#fff}
+.gate-symbol .xorline{stroke:#275dad;stroke-width:2.4;fill:none}
+.gate-meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.gate-meta span{font-size:11px;font-weight:800;background:#eaf1fa;color:#315c89;padding:5px 8px;border-radius:99px}
+.logic-steps{counter-reset:logicstep;display:grid;gap:10px;margin:13px 0}
+.logic-step{position:relative;padding:12px 13px 12px 48px;border:1px solid #e1e8f1;border-radius:12px;background:#fafcff;color:#53627a;font-size:13px;line-height:1.7}
+.logic-step:before{counter-increment:logicstep;content:counter(logicstep);position:absolute;left:13px;top:12px;width:24px;height:24px;border-radius:8px;background:#275dad;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:900}
+.logic-circuit{width:100%;height:auto;display:block;background:#f6f9fd;border:1px solid #e0e8f2;border-radius:14px;margin:14px 0}
+.logic-circuit text{font-family:Arial,sans-serif;fill:#244a75;font-size:13px;font-weight:700}
+.logic-circuit .wire{stroke:#315f8e;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.logic-circuit .block{stroke:#275dad;stroke-width:2;fill:#e8f1fb}.logic-circuit .bubble{stroke:#275dad;stroke-width:2;fill:#fff}
+.logic-check{border:1px solid #dfe7f1;border-radius:13px;margin:10px 0;background:#fbfdff;padding:12px 14px}
+.logic-check summary{cursor:pointer;font-weight:800;color:#244c7d;font-size:13px}.logic-check p{margin-bottom:0}
+.logic-mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.logic-mini{border:1px solid #e0e8f1;border-radius:12px;background:#fbfdff;padding:12px}
+.logic-mini b{display:block;color:#244c7d;font-size:13px;margin-bottom:4px}.logic-mini span{font-size:12px;line-height:1.55;color:#66738d}
+.logic-end{background:linear-gradient(120deg,#eaf2fc,#f4efff);border:1px solid #dce5f2;border-radius:16px;padding:17px;margin-top:16px}
+.logic-end h3{margin:0 0 7px;color:#183b68}.logic-end p{margin:0;color:#4d6078;font-size:13px;line-height:1.7}
+@media(max-width:700px){.gate-gallery{grid-template-columns:1fr}.logic-mini-grid{grid-template-columns:1fr}.logic-section{padding:16px}.logic-table{font-size:12px}.gate-symbol{max-height:130px}}
+
 @media(max-width:720px){.guide-grid{grid-template-columns:1fr}}
 </style>
 <section class="guide-wrap" id="studyGuide">
@@ -54,18 +95,191 @@ body{background:radial-gradient(circle at 90% 0,#e8f0fb 0,transparent 29%),var(-
     <button class="guide-tab" data-guide="g5">Module 12 · OS configuration</button>
     <button class="guide-tab" data-guide="g6">Topic 13 · Virtualization & cloud</button>
   </div>
-  <div class="guide-panel active" id="g1">
-    <div class="guide-grid">
-      <article class="guide-card"><h3>1. Binary logic basics</h3><p>Digital logic works with two values:</p><div class="formula">0 = FALSE / OFF &nbsp; · &nbsp; 1 = TRUE / ON</div><p>A <b>logic gate</b> takes one or more binary inputs and produces one binary output.</p></article>
-      <article class="guide-card"><h3>2. The main gate symbols & rules</h3><table class="mini-table"><tr><th>Gate</th><th>Rule</th><th>Meaning</th></tr><tr><td>AND · ∧</td><td>1 only if all inputs are 1</td><td>Both / all</td></tr><tr><td>OR · ∨</td><td>1 if at least one input is 1</td><td>At least one</td></tr><tr><td>NOT · ¬</td><td>Flips the input</td><td>Opposite</td></tr><tr><td>NAND</td><td>NOT(AND)</td><td>Opposite of AND</td></tr><tr><td>NOR</td><td>NOT(OR)</td><td>Opposite of OR</td></tr><tr><td>XOR · ⊕</td><td>1 if inputs differ</td><td>Different</td></tr><tr><td>XNOR</td><td>1 if inputs are the same</td><td>Same</td></tr></table></article>
-      <article class="guide-card"><h3>3. Truth table to memorise</h3><p>For two inputs A and B, learn these outputs:</p><table class="mini-table"><tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>XOR</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></table><div class="callout">NOT is a one-input gate: NOT 0 = 1 and NOT 1 = 0.</div></article>
-      <article class="guide-card"><h3>4. Boolean expressions</h3><div class="formula">AND: A · B &nbsp; OR: A + B &nbsp; NOT: Ā or ¬A</div><p>Brackets show which operation to do together. Evaluate the expression using the input values, one gate at a time.</p><p><b>Example:</b> If A=1 and B=0, then A·B = 0 and A+B = 1.</p></article>
-      <article class="guide-card"><h3>5. Exam reminders</h3><ul><li>AND needs every input to be 1.</li><li>OR needs at least one input to be 1.</li><li>NOT reverses a single input.</li><li>NAND is the opposite of AND; NOR is the opposite of OR.</li><li>XOR means inputs are different; XNOR means they are the same.</li><li>A truth table lists every possible input combination and its output.</li></ul></article>
-      <article class="guide-card"><h3>6. Number of input combinations</h3><div class="formula">Number of combinations = 2ⁿ</div><p><b>n</b> is the number of binary inputs. For 2 inputs: 2² = 4 rows. For 3 inputs: 2³ = 8 rows.</p></article>
-    </div>
-    <div class="callout">Lesson 1 guide is a general Digital Logic Gates revision guide. If your course slides use any extra symbols or a different notation, send them and this guide can be aligned exactly.</div>
-  </div>
-  <div class="guide-panel" id="g2">
+  
+<div class="guide-panel active" id="g1">
+<div class="logic-reading">
+<section class="logic-section">
+<h3>Lesson 1 · Digital Logic Gates — complete reading guide</h3>
+<p class="logic-lead">Study this chapter from beginning to end. It explains what digital logic is, how each gate works, how to recognise the symbols, how to read and build truth tables, and how to calculate the output of a multi-gate circuit. The gate drawings are built into this page, so they appear without loading external images.</p>
+<div class="logic-callout"><b>By the end of this lesson you should be able to:</b> explain binary inputs and outputs; recognise AND, OR, NOT, NAND, NOR, XOR and XNOR; write Boolean expressions; complete truth tables; evaluate circuits in the correct order; and calculate the number of input combinations.</div>
+<div class="logic-mini-grid">
+<div class="logic-mini"><b>INPUT</b><span>A binary value entering a gate, usually labelled A, B or C.</span></div>
+<div class="logic-mini"><b>LOGIC RULE</b><span>The operation performed on the input values.</span></div>
+<div class="logic-mini"><b>OUTPUT</b><span>The binary result produced by the gate, often labelled Y or Q.</span></div>
+</div>
+</section>
+
+<section class="logic-section">
+<h3>1. Binary logic basics</h3>
+<p>Digital logic works with two values. These values are used to represent the two states of a digital signal:</p>
+<div class="logic-formula">0 = LOW / FALSE / OFF</div><div class="logic-formula">1 = HIGH / TRUE / ON</div>
+<p>A <b>logic gate</b> is an electronic building block. It accepts one or more binary inputs, applies a logical rule, and produces one binary output. A two-input gate might receive A=1 and B=0. Its gate type determines whether the output is 0 or 1.</p>
+<h4>Words you must understand</h4>
+<ul>
+<li><b>Binary:</b> a number system that uses only the digits 0 and 1.</li>
+<li><b>Input:</b> a value supplied to a gate.</li>
+<li><b>Output:</b> the result produced by a gate.</li>
+<li><b>Boolean logic:</b> a mathematical way of describing logical operations using binary values.</li>
+<li><b>Truth table:</b> a table listing every possible input combination and the output for each combination.</li>
+<li><b>Logic circuit:</b> one or more gates connected so that outputs from earlier gates can become inputs to later gates.</li>
+</ul>
+<div class="logic-callout warn"><b>Important:</b> Boolean symbols are not ordinary arithmetic. In Boolean logic, plus (+) means OR and the dot (·) means AND.</div>
+</section>
+
+<section class="logic-section">
+<h3>2. Recognise the seven main gate symbols</h3>
+<p>Read each diagram from left to right. The lines entering from the left are inputs; the line leaving on the right is the output. A small circle at an output is called an <b>inversion bubble</b>. It means “NOT the result” or “reverse the signal”.</p>
+<div class="gate-gallery">
+<article class="gate-card"><h4>AND gate</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="AND gate symbol"><path class="wire" d="M12 32H43 M12 64H43 M119 48H166"/><path class="shape" d="M43 17H78A31 31 0 0 1 78 79H43Z"/><text x="14" y="25">A</text><text x="14" y="58">B</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> output is 1 only when <b>all</b> inputs are 1. If even one input is 0, output is 0.</p><div class="gate-meta"><span>Boolean: A · B</span><span>Think: ALL</span></div></article>
+<article class="gate-card"><h4>OR gate</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="OR gate symbol"><path class="wire" d="M12 32H48 M12 64H48 M125 48H166"/><path class="shape" d="M39 17Q65 48 39 79Q88 78 125 48Q88 18 39 17Z"/><text x="14" y="25">A</text><text x="14" y="58">B</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> output is 1 when <b>at least one</b> input is 1. Output is 0 only when all inputs are 0.</p><div class="gate-meta"><span>Boolean: A + B</span><span>Think: ANY</span></div></article>
+<article class="gate-card"><h4>NOT gate (inverter)</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="NOT gate symbol"><path class="wire" d="M12 48H46 M121 48H166"/><path class="shape" d="M46 17L111 48L46 79Z"/><circle class="bubble" cx="117" cy="48" r="5"/><text x="15" y="39">A</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> reverses one input. A 0 becomes 1 and a 1 becomes 0. A NOT gate has one input.</p><div class="gate-meta"><span>Boolean: Ā or ¬A</span><span>Think: FLIP</span></div></article>
+<article class="gate-card"><h4>NAND gate</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="NAND gate symbol"><path class="wire" d="M12 32H43 M12 64H43 M128 48H166"/><path class="shape" d="M43 17H78A31 31 0 0 1 78 79H43Z"/><circle class="bubble" cx="121" cy="48" r="5"/><text x="14" y="25">A</text><text x="14" y="58">B</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> NOT-AND. It is the opposite of AND. Output is 0 only when all inputs are 1.</p><div class="gate-meta"><span>Boolean: NOT(A · B)</span><span>AND + bubble</span></div></article>
+<article class="gate-card"><h4>NOR gate</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="NOR gate symbol"><path class="wire" d="M12 32H48 M12 64H48 M134 48H166"/><path class="shape" d="M39 17Q65 48 39 79Q88 78 125 48Q88 18 39 17Z"/><circle class="bubble" cx="128" cy="48" r="5"/><text x="14" y="25">A</text><text x="14" y="58">B</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> NOT-OR. It is the opposite of OR. Output is 1 only when all inputs are 0.</p><div class="gate-meta"><span>Boolean: NOT(A + B)</span><span>OR + bubble</span></div></article>
+<article class="gate-card"><h4>XOR gate (exclusive OR)</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="XOR gate symbol"><path class="wire" d="M12 32H48 M12 64H48 M125 48H166"/><path class="xorline" d="M25 17Q51 48 25 79"/><path class="shape" d="M39 17Q65 48 39 79Q88 78 125 48Q88 18 39 17Z"/><text x="14" y="25">A</text><text x="14" y="58">B</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> output is 1 when the two inputs are <b>different</b>: one input is 0 and the other is 1.</p><div class="gate-meta"><span>Boolean: A ⊕ B</span><span>Think: DIFFERENT</span></div></article>
+<article class="gate-card"><h4>XNOR gate (exclusive NOR)</h4>
+<svg class="gate-symbol" viewBox="0 0 180 96" role="img" aria-label="XNOR gate symbol"><path class="wire" d="M12 32H48 M12 64H48 M134 48H166"/><path class="xorline" d="M25 17Q51 48 25 79"/><path class="shape" d="M39 17Q65 48 39 79Q88 78 125 48Q88 18 39 17Z"/><circle class="bubble" cx="128" cy="48" r="5"/><text x="14" y="25">A</text><text x="14" y="58">B</text><text x="151" y="40">Y</text></svg>
+<p><b>Rule:</b> output is 1 when the two inputs are the <b>same</b>: both 0 or both 1.</p><div class="gate-meta"><span>Boolean: NOT(A ⊕ B)</span><span>Think: SAME</span></div></article>
+</div>
+<div class="logic-callout"><b>Symbol recognition tip:</b> NAND is an AND symbol plus a bubble. NOR is an OR symbol plus a bubble. XNOR is an XOR symbol plus a bubble. The bubble always means inversion.</div>
+<h4>Gate rules side by side</h4>
+<div class="logic-table-wrap"><table class="logic-table"><thead><tr><th>Gate</th><th>When output is 1</th><th>When output is 0</th></tr></thead><tbody>
+<tr><td>AND</td><td>All inputs are 1</td><td>At least one input is 0</td></tr><tr><td>OR</td><td>At least one input is 1</td><td>All inputs are 0</td></tr><tr><td>NOT</td><td>Input is 0</td><td>Input is 1</td></tr><tr><td>NAND</td><td>At least one input is 0</td><td>All inputs are 1</td></tr><tr><td>NOR</td><td>All inputs are 0</td><td>At least one input is 1</td></tr><tr><td>XOR</td><td>Inputs are different</td><td>Inputs are the same</td></tr><tr><td>XNOR</td><td>Inputs are the same</td><td>Inputs are different</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="logic-section">
+<h3>3. Truth tables — how to read and complete them</h3>
+<p>A truth table lists every possible combination of the inputs and shows the output for each row. With two inputs, each can be 0 or 1, giving four combinations: 00, 01, 10 and 11.</p>
+<div class="logic-steps">
+<div class="logic-step"><b>Read the input columns.</b> A and B are the values entering the gate.</div>
+<div class="logic-step"><b>Apply the gate rule.</b> For AND ask “Are both 1?” For OR ask “Is at least one 1?”</div>
+<div class="logic-step"><b>Write the output.</b> Write 1 when the rule is true and 0 when it is false.</div>
+<div class="logic-step"><b>Check the row count.</b> Two inputs require four rows. Three inputs require eight rows.</div>
+</div>
+<h4>Complete two-input truth table</h4>
+<div class="logic-table-wrap"><table class="logic-table"><thead><tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>NAND</th><th>NOR</th><th>XOR</th><th>XNOR</th></tr></thead><tbody>
+<tr><td>0</td><td>0</td><td class="zero">0</td><td class="zero">0</td><td class="one">1</td><td class="one">1</td><td class="zero">0</td><td class="one">1</td></tr>
+<tr><td>0</td><td>1</td><td class="zero">0</td><td class="one">1</td><td class="one">1</td><td class="zero">0</td><td class="one">1</td><td class="zero">0</td></tr>
+<tr><td>1</td><td>0</td><td class="zero">0</td><td class="one">1</td><td class="one">1</td><td class="zero">0</td><td class="one">1</td><td class="zero">0</td></tr>
+<tr><td>1</td><td>1</td><td class="one">1</td><td class="one">1</td><td class="zero">0</td><td class="zero">0</td><td class="zero">0</td><td class="one">1</td></tr>
+</tbody></table></div>
+<p><b>Observe the patterns:</b> AND has one 1 only in the last row. OR has one 0 only in the first row. NAND and NOR reverse their matching AND and OR outputs. XOR is 1 for the middle two rows because the inputs differ. XNOR is 1 for the first and last rows because the inputs match.</p>
+<h4>NOT truth table</h4>
+<div class="logic-table-wrap"><table class="logic-table" style="max-width:360px"><thead><tr><th>Input A</th><th>NOT A</th></tr></thead><tbody><tr><td>0</td><td class="one">1</td></tr><tr><td>1</td><td class="zero">0</td></tr></tbody></table></div>
+<div class="logic-callout"><b>Memory sentence:</b> AND = all; OR = at least one; XOR = different; XNOR = same; bubble = invert.</div>
+</section>
+
+<section class="logic-section">
+<h3>4. Boolean expressions and symbols</h3>
+<p>Boolean algebra uses letters to represent inputs. A, B and C are common input variables. Y is often used to name the final output.</p>
+<div class="logic-table-wrap"><table class="logic-table"><thead><tr><th>Operation</th><th>Notation</th><th>Read it as</th></tr></thead><tbody>
+<tr><td>AND</td><td><b>A · B</b> or <b>AB</b></td><td>A AND B</td></tr><tr><td>OR</td><td><b>A + B</b></td><td>A OR B</td></tr><tr><td>NOT</td><td><b>Ā</b>, <b>¬A</b> or <b>A'</b></td><td>NOT A</td></tr><tr><td>NAND</td><td><b>NOT(A · B)</b></td><td>NOT (A AND B)</td></tr><tr><td>NOR</td><td><b>NOT(A + B)</b></td><td>NOT (A OR B)</td></tr><tr><td>XOR</td><td><b>A ⊕ B</b></td><td>A exclusive OR B</td></tr><tr><td>XNOR</td><td><b>NOT(A ⊕ B)</b></td><td>NOT (A exclusive OR B)</td></tr>
+</tbody></table></div>
+<p>A line above a letter, a prime mark (') or the NOT sign (¬) means inversion. For example, Ā means the opposite of A.</p>
+<h4>Worked examples</h4>
+<p><b>Example A: A=1 and B=0</b></p>
+<div class="logic-formula">A · B = 1 AND 0 = 0</div><div class="logic-formula">A + B = 1 OR 0 = 1</div><div class="logic-formula">Ā = NOT 1 = 0</div><div class="logic-formula">A ⊕ B = 1 (different)</div>
+<p><b>Example B: A=0 and B=0</b></p>
+<div class="logic-formula">A · B = 0</div><div class="logic-formula">A + B = 0</div><div class="logic-formula">A ⊕ B = 0</div><div class="logic-formula">A XNOR B = 1 (same)</div>
+<div class="logic-callout warn">When an expression contains brackets, calculate the operation inside the brackets first. Work one operation at a time rather than guessing the final answer.</div>
+</section>
+
+<section class="logic-section">
+<h3>5. Follow a multi-gate circuit step by step</h3>
+<p>In a circuit with more than one gate, the output from an earlier gate becomes the input to a later gate. Calculate each intermediate result before calculating the final output.</p>
+<svg class="logic-circuit" viewBox="0 0 720 220" role="img" aria-label="A and B enter an AND gate; C enters a NOT gate; these outputs enter an OR gate to produce Y">
+<text x="18" y="44">A</text><text x="18" y="91">B</text><text x="18" y="174">C</text>
+<path class="wire" d="M36 40H110 M36 87H110 M190 64H275V75H415 M36 170H110 M165 170H275V125H415 M505 100H670"/>
+<rect class="block" x="110" y="25" width="80" height="78" rx="12"/><text x="150" y="69" text-anchor="middle">AND</text><rect class="block" x="110" y="145" width="55" height="50" rx="12"/><text x="137" y="175" text-anchor="middle">NOT</text><rect class="block" x="415" y="67" width="90" height="66" rx="12"/><text x="460" y="105" text-anchor="middle">OR</text><text x="677" y="91">Y</text>
+</svg>
+<p>This example has the Boolean expression:</p><div class="logic-formula">Y = (A · B) + C̄</div>
+<div class="logic-steps">
+<div class="logic-step"><b>Step 1 — AND:</b> calculate P = A · B.</div>
+<div class="logic-step"><b>Step 2 — NOT:</b> calculate Q = C̄, which means reverse C.</div>
+<div class="logic-step"><b>Step 3 — OR:</b> combine the intermediate outputs: Y = P + Q.</div>
+</div>
+<h4>Worked input values: A=1, B=0, C=0</h4>
+<div class="logic-table-wrap"><table class="logic-table"><thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead><tbody>
+<tr><td>1</td><td>P = A · B = 1 · 0</td><td class="zero">0</td></tr><tr><td>2</td><td>Q = C̄ = NOT 0</td><td class="one">1</td></tr><tr><td>3</td><td>Y = P + Q = 0 OR 1</td><td class="one">1</td></tr>
+</tbody></table></div>
+<p><b>Final output: Y=1.</b> The OR gate outputs 1 because one of its inputs (Q) is 1.</p>
+</section>
+
+<section class="logic-section">
+<h3>6. Number of input combinations</h3>
+<p>Each independent input has two possible values: 0 or 1. The number of possible combinations is:</p>
+<div class="logic-formula">Number of rows = 2ⁿ</div><p><b>n</b> is the number of independent input variables.</p>
+<div class="logic-table-wrap"><table class="logic-table"><thead><tr><th>Inputs</th><th>Calculation</th><th>Rows required</th></tr></thead><tbody><tr><td>1</td><td>2¹</td><td>2</td></tr><tr><td>2</td><td>2²</td><td>4</td></tr><tr><td>3</td><td>2³</td><td>8</td></tr><tr><td>4</td><td>2⁴</td><td>16</td></tr><tr><td>5</td><td>2⁵</td><td>32</td></tr></tbody></table></div>
+<h4>Three-input row order</h4>
+<div class="logic-table-wrap"><table class="logic-table" style="max-width:420px"><thead><tr><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+<tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td></tr>
+</tbody></table></div>
+<p>For three inputs, the rightmost column changes on every row, the middle column changes after every two rows, and the left column changes after every four rows.</p>
+</section>
+
+<section class="logic-section">
+<h3>7. Where logic gates are used</h3>
+<p>Logic gates are combined to build more complex digital circuits in processors, memory, control systems and electronic devices.</p>
+<div class="logic-mini-grid">
+<div class="logic-mini"><b>AND · conditions together</b><span>A system might unlock only when the correct key is present AND the user is authorised.</span></div>
+<div class="logic-mini"><b>OR · alternatives</b><span>An alarm might activate when the smoke detector OR heat detector reports danger.</span></div>
+<div class="logic-mini"><b>NOT · reverse a condition</b><span>A circuit can use NOT to represent the opposite of a signal, such as “not closed”.</span></div>
+<div class="logic-mini"><b>XOR · compare bits</b><span>XOR is used in binary arithmetic and parity-related circuits because it is 1 when bits differ.</span></div>
+<div class="logic-mini"><b>NAND / NOR · circuit building</b><span>NAND and NOR are called universal gates: combinations of either one can build any Boolean logic function.</span></div>
+<div class="logic-mini"><b>XNOR · equality check</b><span>XNOR is useful when a circuit needs a 1 when two bits are identical.</span></div>
+</div>
+</section>
+
+<section class="logic-section">
+<h3>8. Common exam mistakes</h3>
+<ul>
+<li><b>AND vs OR:</b> AND needs every input to be 1; OR needs at least one input to be 1.</li>
+<li><b>NAND vs AND:</b> calculate AND first, then reverse the result.</li>
+<li><b>NOR vs OR:</b> calculate OR first, then reverse the result.</li>
+<li><b>XOR vs XNOR:</b> XOR means different; XNOR means same.</li>
+<li><b>Forgetting the bubble:</b> a small circle means inversion.</li>
+<li><b>Missing truth-table rows:</b> use 2ⁿ to check the required number of rows.</li>
+<li><b>Skipping intermediate gates:</b> calculate each gate in sequence.</li>
+<li><b>Reading + as arithmetic:</b> in Boolean logic, + means OR.</li>
+</ul>
+<div class="logic-callout"><b>Fast exam method:</b> identify the gate → remember its rule → substitute the input values → calculate the output → check for an inversion bubble.</div>
+</section>
+
+<section class="logic-section">
+<h3>9. Extra reading · De Morgan’s laws</h3>
+<p>These rules explain how NOT works when it is applied to a complete AND or OR expression. They are useful for Boolean simplification and for understanding equivalent circuits.</p>
+<div class="logic-formula">NOT(A AND B) = (NOT A) OR (NOT B)</div>
+<div class="logic-formula">NOT(A OR B) = (NOT A) AND (NOT B)</div>
+<p>These are called <b>De Morgan’s laws</b>. Treat this as additional revision unless your class specifically includes Boolean simplification in its assessment.</p>
+</section>
+
+<section class="logic-section">
+<h3>10. Check your understanding</h3>
+<p>Try each question yourself first. Open the answer only after you have made your choice.</p>
+<details class="logic-check"><summary>Check 1 · A=1 and B=0. What is the AND output?</summary><p><span class="logic-badge">Answer: 0</span> AND requires all inputs to be 1. B is 0, so output is 0.</p></details>
+<details class="logic-check"><summary>Check 2 · A=0 and B=0. What is the OR output?</summary><p><span class="logic-badge">Answer: 0</span> OR gives 1 when at least one input is 1. Both inputs are 0.</p></details>
+<details class="logic-check"><summary>Check 3 · A=1 and B=1. What is the NAND output?</summary><p><span class="logic-badge">Answer: 0</span> AND gives 1 for two 1 inputs; NAND reverses it to 0.</p></details>
+<details class="logic-check"><summary>Check 4 · A=1 and B=0. What is the XOR output?</summary><p><span class="logic-badge">Answer: 1</span> The inputs are different, so XOR outputs 1.</p></details>
+<details class="logic-check"><summary>Check 5 · How many truth-table rows are needed for three inputs?</summary><p><span class="logic-badge">Answer: 8</span> Calculate 2³ = 8.</p></details>
+<details class="logic-check"><summary>Check 6 · What does the small circle on a gate symbol mean?</summary><p><span class="logic-badge">Answer: inversion / NOT</span> It means the signal is reversed at that point.</p></details>
+</section>
+
+<section class="logic-end"><h3>Final revision checklist</h3><p>Before the exam, make sure you can define a logic gate; identify all seven gate symbols; explain the inversion bubble; reproduce the complete two-input truth table; translate symbols into Boolean expressions; calculate a circuit one gate at a time; calculate 2ⁿ rows; and explain AND/OR, NAND/NOR and XOR/XNOR without mixing them up.</p></section>
+</div>
+</div>
+<div class="guide-panel" id="g2">
     <div class="guide-grid">
       <article class="guide-card"><h3>1. Storage basics</h3><div class="formula">1 bit = 0 or 1<br>1 byte = 8 bits<br>1 byte = 2⁸ = 256 patterns</div><ul><li>Unsigned byte: 0 to 255.</li><li>Signed 8-bit integer (two's complement): −128 to +127.</li><li>A word is a group of bytes; its size depends on the computer.</li><li>A memory address identifies a storage location.</li></ul></article>
       <article class="guide-card"><h3>2. Number systems & symbols</h3><table class="mini-table"><tr><th>System</th><th>Base</th><th>Allowed symbols</th></tr><tr><td>Binary</td><td>2</td><td>0, 1</td></tr><tr><td>Decimal</td><td>10</td><td>0–9</td></tr><tr><td>Octal</td><td>8</td><td>0–7</td></tr><tr><td>Hexadecimal</td><td>16</td><td>0–9, A–F</td></tr></table><div class="formula">Hex: A=10 · B=11 · C=12 · D=13 · E=14 · F=15</div><p>The small subscript tells you the base: 101₂ is binary; 101₁₀ is decimal.</p></article>
